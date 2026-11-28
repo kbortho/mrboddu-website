@@ -33,7 +33,7 @@ def tel(n):
 
 def guide_price_table():
     rows = "".join(f"<tr><td>{op}</td><td>&pound;{price}</td></tr>" for _, op, price in C.GUIDE_PRICES)
-    return (f'<table>\n<thead><tr><th scope="col">Operation</th><th scope="col">Guide price</th></tr></thead>\n'
+    return (f'<table>\n<thead><tr><th scope="col">Operation</th><th scope="col">All-inclusive guide price</th></tr></thead>\n'
             f"<tbody>{rows}</tbody>\n</table>\n"
             "<p><strong>Please check the current price with Nuffield Health Ipswich before you decide.</strong> "
             f"These guide prices are published by the hospital and were checked on {C.PRICES_CHECKED}, but they can change. "
