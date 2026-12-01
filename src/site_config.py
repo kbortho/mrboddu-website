@@ -20,12 +20,12 @@ BUPA = "https://www.finder.bupa.co.uk/Consultant/view/299151/mr_krishna_boddu"
 NJR = "https://surgeonprofile.njrcentre.org.uk/SurgeonProfile?gmccode=5206961"
 MAPS = "https://www.google.com/maps/search/?api=1&query=Nuffield+Health+Ipswich+Hospital+Foxhall+Road+IP4+5SW"
 INSURERS = ["Bupa", "AXA Health", "Aviva", "Vitality", "WPA", "Allianz", "Healix"]
-RATING_NOTE = "as of November 2026"
+RATING_NOTE = "as of December 2026"
 # Review scores shown on the site: refresh monthly with the Google count below
 DOCTIFY_RATING = "4.96"
-DOCTIFY_REVIEWS = 124
+DOCTIFY_REVIEWS = 126
 TOPDOCTORS_RATING = "5.0"
-TOPDOCTORS_REVIEWS = 32
+TOPDOCTORS_REVIEWS = 36
 # Nuffield Health Ipswich self-pay guide prices (from NUFFIELD_PRICING). Recheck monthly.
 NUFFIELD_PRICING = "https://www.nuffieldhealth.com/hospitals/ipswich/pricing"
 GUIDE_PRICES = [  # (token suffix, operation, price in pounds)
@@ -34,12 +34,12 @@ GUIDE_PRICES = [  # (token suffix, operation, price in pounds)
     ("PKR", "Partial (unicompartmental) knee replacement", "17,882"),
     ("SCOPE", "Knee arthroscopy (keyhole surgery)", "5,125"),
 ]
-PRICES_CHECKED = "14 November 2026"
+PRICES_CHECKED = "1 December 2026"
 LINKEDIN = "https://www.linkedin.com/in/bodduk"
 ORCID = "https://orcid.org/0000-0003-2553-8301"
 RESEARCHGATE = "https://www.researchgate.net/profile/Krishna-Boddu"
 GOOGLE_PROFILE = "https://maps.google.com/?cid=11382432351318201432"
-GOOGLE_REVIEWS = 25
+GOOGLE_REVIEWS = 27
 GOOGLE_RATING = "5.0"
 GOOGLE_REVIEW_URL = "https://g.page/r/CVhUPLTqhfadEAI/review"
 CLINIC_TIMES = "Monday, 8.30am to 12.30pm, and some Friday mornings"
