@@ -19,7 +19,8 @@ from pages_guides4 import GUIDES4
 from pages_guides5 import GUIDES5
 from pages_guides6 import GUIDES6
 from pages_guides7 import GUIDES7
-GUIDES = GUIDES + GUIDES2 + GUIDES3 + GUIDES4 + GUIDES5 + GUIDES6 + GUIDES7
+from pages_guides8 import GUIDES8
+GUIDES = GUIDES + GUIDES2 + GUIDES3 + GUIDES4 + GUIDES5 + GUIDES6 + GUIDES7 + GUIDES8
 
 OUT = os.path.join(os.path.dirname(HERE), "site")
 LASTMOD = "2026-11-09"

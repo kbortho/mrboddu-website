@@ -61,7 +61,7 @@ GUIDES7 = [
 <p>Metal-on-metal hips, which caused problems in the past, are no longer used, and I do not use them.</p>
 <h2>What about ceramic hip resurfacing?</h2>
 <p>Hip resurfacing is an alternative to a standard hip replacement, mainly for younger, active people. Instead of removing the ball at the top of the thigh bone, it is reshaped and capped, so more of your own bone is kept. Older metal-on-metal resurfacings caused problems and are rarely used now. Newer resurfacings made of ceramic on ceramic have been developed to avoid these problems.</p>
-<p>Ceramic resurfacing is an evolving option. The UK National Joint Registry reports that the number of ceramic resurfacings is still small and the follow-up is short, so long-term, large-scale results are still awaited.</p>
+<p>Ceramic resurfacing is an evolving option. The UK National Joint Registry reports that the number of ceramic resurfacings is still small and the follow-up is short, so long-term, large-scale results are still awaited. See <a href="/hip-resurfacing-or-hip-replacement/">hip resurfacing or hip replacement?</a></p>
 
 <h2>Fixation: cemented or uncemented?</h2>
 <p>Implants are fixed to the bone in one of two ways:</p>
@@ -255,6 +255,7 @@ GUIDES7 = [
 </ul>
 
 <h2>Questions before your operation</h2>
+<p>For more detail, see <a href="/medicines-before-hip-or-knee-replacement/">medicines before your operation</a>, <a href="/anaesthetic-and-day-of-hip-or-knee-replacement/">your anaesthetic and the day of your operation</a>, <a href="/help-at-home-after-hip-or-knee-replacement/">help at home and what to bring to hospital</a> and <a href="/risks-of-hip-and-knee-replacement/">risks and complications</a>.</p>
 <p>If you have any questions, please contact my secretary or the hospital. See also <a href="/your-operation/">your operation and recovery</a>.</p>
 """,
 "sources": [NICE_180, NICE_157B, PUNNOOSE_23, MILLS_11],
