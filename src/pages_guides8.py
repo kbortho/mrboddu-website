@@ -28,6 +28,9 @@ NHS_KNEE = '<a href="https://www.nhs.uk/tests-and-treatments/knee-replacement/">
 NICE_TA304 = '<a href="https://www.nice.org.uk/guidance/ta304">NICE technology appraisal TA304: Total hip replacement and resurfacing arthroplasty for end-stage arthritis of the hip (2014).</a>'
 XIE_24 = '<a href="https://doi.org/10.1530/EOR-23-0099">Xie F, Sheng S, Palan J, Pandit HG. Metal-on-metal hip resurfacing arthroplasty: is it safe and reliable? EFORT Open Rev 2024;9:751&ndash;61.</a>'
 MHRA_MOM = '<a href="https://www.gov.uk/drug-device-alerts/all-metal-on-metal-mom-hip-replacements-updated-advice-for-follow-up-of-patients">MHRA Medical Device Alert: All metal-on-metal (MoM) hip replacements: updated advice for follow-up of patients (MDA/2017/018).</a>'
+SMITH_12 = '<a href="https://doi.org/10.1016/S0140-6736(12)60989-1">Smith AJ, Dieppe P, Howard PW, Blom AW; National Joint Registry for England and Wales. Failure rates of metal-on-metal hip resurfacings: analysis of data from the National Joint Registry for England and Wales. Lancet 2012;380:1759&ndash;66.</a>'
+NEWCASTLE_RECERF = '<a href="https://www.newcastle-hospitals.nhs.uk/news/hip-resurfacing-device-receives-approval-following-study-involving-newcastle-experts/">Newcastle upon Tyne Hospitals NHS Foundation Trust. Hip resurfacing device receives approval following study involving Newcastle experts (ReCerf, October 2025).</a>'
+KOH_26 = '<a href="https://index.mirasmart.com/AAOS2026/PDFfiles/AAOS2026-005329.pdf">Koh CK, Walter WL, Yates P, Manktelow A, DeSmet KA, Holland JP, Beaul&eacute; PE. Influence of head size and gender on the five-year survivorship of a ceramic-on-ceramic hip resurfacing: an international multi-center study. AAOS Annual Meeting 2026 (conference abstract).</a>'
 IMPERIAL_H1 = '<a href="https://www.imperial.ac.uk/news/266733/new-implant-enabling-women-access-resurfacing">Imperial College London. New implant enabling women to access hip resurfacing surgery awarded CE mark (30 July 2025).</a>'
 
 GUIDES8 = [
@@ -437,13 +440,18 @@ GUIDES8 = [
 <p>Most resurfacings in the past were metal-on-metal: a metal cap moving in a metal cup. In the UK, these became popular in the early 2000s, but problems emerged:</p>
 <ul>
 <li><strong>Metal wear:</strong> tiny metal particles from the bearing can cause inflammation and damage to the soft tissues around the hip in some people. People with these implants need regular checks, including blood tests for metal levels, as advised by the UK medicines regulator (MHRA).</li>
-<li><strong>Results in women:</strong> failure rates were much higher in women and in people with smaller hips. In one series, 99 in 100 resurfacings in men were still working after more than 10 years, but only about 91 in 100 in women.</li>
+<li><strong>Results in women and smaller hips:</strong> a study of more than 30,000 resurfacings in the UK National Joint Registry, published in the Lancet in 2012, found much higher failure rates in women and in people with smaller hips. For a 55-year-old woman, about 6 to 8 in 100 resurfacings were predicted to need a revision within 5 years, compared with about 1 to 2 in 100 for a standard hip replacement. Resurfacing did as well as a hip replacement only in men with large hips, and the authors advised against resurfacing in women.</li>
 <li><strong>Revision rates overall:</strong> in the UK National Joint Registry, about 7 in 100 of the most widely used resurfacing were revised within 10 years, which is higher than for a well-proven hip replacement.</li>
 </ul>
 <p>For these reasons, metal-on-metal resurfacing is now used only in a small number of carefully selected patients, mostly younger men with larger hips.</p>
 
 <h2>Ceramic resurfacing</h2>
-<p>Ceramic resurfacings have been developed to avoid the problems of metal wear, and to make resurfacing suitable for women and people with smaller hips. One ceramic design, developed at Imperial College London, received its CE mark in July 2025, with results in more than 100 patients followed up for over 5 years. These early results are encouraging.</p>
+<p>Ceramic resurfacings have been developed to avoid the problems of metal wear, and to make resurfacing suitable for women and people with smaller hips. Two ceramic designs are now available in the UK:</p>
+<ul>
+<li><strong>ReCerf</strong> (MatOrtho) received its CE mark in 2025. An international study of 604 patients, presented in 2026, reported that 98 in 100 were still working at 5 years, with similar results in men and women. The average follow-up was about 4 years.</li>
+<li><strong>H1</strong> (Embody, developed at Imperial College London) received its CE mark in July 2025, with results in more than 100 patients followed up for over 5 years.</li>
+</ul>
+<p>These early results are encouraging.</p>
 <p>However, the National Joint Registry reports that the number of ceramic resurfacings is still small and the follow-up is short. We know from experience that an implant can look good in its first few years and still perform less well later. My own research, using National Joint Registry data, found that results in the first 3 to 5 years are a poor guide to how a hip replacement will perform at 15 years.</p>
 
 <h2>Why I recommend a total hip replacement for now</h2>
@@ -454,7 +462,7 @@ GUIDES8 = [
 <h2>Talking it through</h2>
 <p>If you are interested in hip resurfacing, I am happy to talk through the options and the evidence with you at your consultation, so that you can make an informed choice.</p>
 """,
-"sources": [NJR_23, NJR_REPORTS7, BODDU_HIP23, NICE_TA304, XIE_24, MHRA_MOM, IMPERIAL_H1],
+"sources": [SMITH_12, NJR_23, NJR_REPORTS7, BODDU_HIP23, NICE_TA304, XIE_24, MHRA_MOM, KOH_26, NEWCASTLE_RECERF, IMPERIAL_H1],
 "related": ["hip-replacement", "which-hip-replacement-implant", "am-i-too-young-for-a-joint-replacement", "how-long-do-hip-and-knee-replacements-last"],
 },
 ]
