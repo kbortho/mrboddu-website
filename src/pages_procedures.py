@@ -78,7 +78,7 @@ PROCEDURES = [
 <p>See the <a href="/hip-replacement-recovery/">week-by-week hip replacement recovery guide</a>, and read more about <a href="/your-operation/">preparing for and recovering from your operation</a>.</p>
 
 <h2>How long does a hip replacement last?</h2>
-<p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 95 in 100 of these hip replacements last more than 15 years after surgery, and many last longer. However, individual factors, such as your age and activity level, can affect this significantly. I prefer implants with a long, proven track record because my own research, using National Joint Registry data, found that good results in the first 3 to 5 years are a poor guide to how an implant will perform at 15 years.</p>
+<p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 96 in 100 of these hip replacements last more than 20 years when the stem is cemented (a &ldquo;hybrid&rdquo; hip), and 96 in 100 last more than 15 years when both parts are uncemented. However, individual factors, such as your age and activity level, can affect this significantly. I prefer implants with a long, proven track record because my own research, using National Joint Registry data, found that good results in the first 3 to 5 years are a poor guide to how an implant will perform at 15 years.</p>
 
 <h2>Risks</h2>
 <p>Hip replacement is a common and generally successful operation, but every operation carries risks. They include infection (about 1 in 100), blood clots in the leg or lungs, dislocation of the new joint, a difference in leg length, a fracture around the implant, nerve or blood vessel injury, and wear or loosening that may need further surgery in the future. I will explain how these apply to you and the steps we take to reduce them.</p>
@@ -175,7 +175,7 @@ PROCEDURES = [
 <p>Most people have much less pain and can do more after a knee replacement. Around 1 in 5 people still have some pain or are not fully satisfied, so I will help you weigh this up before you decide.</p>
 
 <h2>How long does a knee replacement last?</h2>
-<p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 95 in 100 of these knee replacements last more than 15 years after surgery, and many last longer. However, individual factors, such as your age and activity level, can affect this significantly.</p>
+<p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 96 in 100 of these knee replacements last more than 20 years after surgery. However, individual factors, such as your age and activity level, can affect this significantly.</p>
 
 <h2>Risks</h2>
 <p>Risks include infection (about 1 in 100), blood clots, stiffness (occasionally needing a manipulation under anaesthetic), ongoing pain, wound problems, nerve or blood vessel injury, a fracture around the implant, and wear or loosening that may need further surgery in the future.</p>
@@ -215,7 +215,7 @@ PROCEDURES = [
 <p>See <a href="/partial-vs-total-knee-replacement/">partial or total knee replacement compared side by side</a>.</p>
 
 <h2>How long does a partial knee replacement last?</h2>
-<p>For most partial knee replacements, I use the ZUK implant, one of the best-performing partial knees in the UK National Joint Registry, with one of the longest track records. Registry figures show that 91 in 100 of these partial knee replacements last more than 15 years after surgery, and many last longer. This compares with 95 in 100 for the total knee replacements I use. However, individual factors, such as your age and activity level, can affect this significantly.</p>
+<p>For most partial knee replacements, I use the ZUK implant, one of the best-performing partial knees in the UK National Joint Registry, with one of the longest track records. Registry figures show that 91 in 100 of these partial knee replacements last more than 15 years after surgery, and many last longer. This compares with 96 in 100 lasting more than 20 years for the total knee replacements I use. However, individual factors, such as your age and activity level, can affect this significantly.</p>
 
 <h2>Robotic assistance</h2>
 <p>Where it is suitable, I can perform a partial knee replacement with <a href="/robotic-hip-and-knee-replacement/">Mako robotic assistance</a>, which helps position the implant precisely.</p>
