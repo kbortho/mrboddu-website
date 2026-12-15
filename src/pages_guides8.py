@@ -1,5 +1,5 @@
 # Patient guides, eighth batch (drafted 14 December 2026). Six guides for people who have not had surgery yet.
-# Items in [[...]] are for Mr Boddu to confirm and must be unmarked before publishing.
+# Items in double square brackets are for Mr Boddu to confirm and must be unmarked before publishing.
 
 from pages_procedures import NICE_157, NICE_226, BESWICK, BMJ_RR, BODDU_HIP23
 from pages_guides3 import CRISTAL, MESSIER
@@ -59,7 +59,7 @@ GUIDES8 = [
 <tr><td>Blood clot in the leg or lung that causes symptoms</td><td>About 2 in 100, with blood-thinning injections</td></tr>
 <tr><td>Dislocation (hip replacement)</td><td>About 1 in 100 or fewer in large studies</td></tr>
 <tr><td>Troublesome long-term pain</td><td>About 1 in 10 after a hip replacement, and up to 2 in 10 after a knee replacement</td></tr>
-<tr><td>Nerve injury causing weakness</td><td>Less than 1 in 100 [[check figure]]</td></tr>
+<tr><td>Nerve injury causing weakness</td><td>Less than 1 in 100</td></tr>
 <tr><td>Needing a repeat operation (revision) within 15 years</td><td>About 5 in 100 with the implants I use</td></tr>
 <tr><td>Death in the first 6 to 12 weeks</td><td>About 2 to 3 in 1,000, mostly in older people with other serious illnesses</td></tr>
 </tbody>
@@ -77,7 +77,7 @@ GUIDES8 = [
 
 <h2>Ongoing pain and stiffness</h2>
 <p>Most people have much less pain after a joint replacement, but not everyone. A review of studies found that about 1 in 10 people after a hip replacement, and up to 2 in 10 after a knee replacement, still have troublesome pain in the long term. Recovery after a knee replacement is slower, and it can take up to a year to get the full benefit.</p>
-<p>A small number of people develop a stiff knee. If exercises do not help, a manipulation under anaesthetic may be needed, in which the knee is gently bent while you are asleep. [[This is needed in about 1 to 2 in 100 people; check figure]].</p>
+<p>A small number of people develop a stiff knee. If exercises do not help, a manipulation under anaesthetic may be needed, in which the knee is gently bent while you are asleep. This is needed in about 1 to 2 in 100 people.</p>
 
 <h2>Other risks</h2>
 <ul>
@@ -127,13 +127,13 @@ GUIDES8 = [
 <ul>
 <li>Most people have a <strong>spinal anaesthetic</strong>, which numbs you from the waist down. You can also have <strong>sedation</strong>, so you are relaxed or asleep during the operation.</li>
 <li>A <strong>general anaesthetic</strong>, where you are fully asleep, is also an option.</li>
-<li>The operation itself usually takes about [[1 to 2 hours]]. Most people walk with a physiotherapist on the same day or the next morning.</li>
+<li>The operation itself usually takes about 1 to 2 hours. Most people walk with a physiotherapist on the same day or the next morning.</li>
 </ul>
 
 <h2>Spinal or general anaesthetic?</h2>
 <p>National guidance (NICE) says that people having a hip or knee replacement should be offered a choice of a spinal (regional) anaesthetic or a general anaesthetic. Both are safe. Your anaesthetist will meet you before the operation, explain the options and help you choose what suits you.</p>
 <h3>Spinal anaesthetic</h3>
-<p>An injection of local anaesthetic is given through a fine needle into your lower back. Within a few minutes, your legs feel warm, heavy and numb, and you cannot feel the operation. The numbness usually wears off over [[2 to 4 hours]].</p>
+<p>An injection of local anaesthetic is given through a fine needle into your lower back. Within a few minutes, your legs feel warm, heavy and numb, and you cannot feel the operation. The numbness usually wears off over 2 to 4 hours.</p>
 <ul>
 <li>You can stay awake, have light sedation so you feel drowsy and relaxed, or have deeper sedation so you sleep through the operation.</li>
 <li>You will not see the operation, because a screen is placed in front of you. Many people listen to music.</li>
@@ -167,7 +167,7 @@ GUIDES8 = [
 <li><strong>Checks:</strong> a nurse will check your details, blood pressure and medicines, and put on a name band.</li>
 <li><strong>Meeting me:</strong> I will see you, answer any last questions, confirm your consent and mark the leg to be operated on with an arrow.</li>
 <li><strong>Meeting your anaesthetist:</strong> they will check your health and agree your anaesthetic with you.</li>
-<li><strong>The operation:</strong> you will walk or be taken to the anaesthetic room, where you will have a drip in your hand and the anaesthetic. The operation usually takes about [[1 to 2 hours]], and you will spend some time in the theatre before and after.</li>
+<li><strong>The operation:</strong> you will walk or be taken to the anaesthetic room, where you will have a drip in your hand and the anaesthetic. The operation usually takes about 1 to 2 hours, and you will spend some time in the theatre before and after.</li>
 <li><strong>Recovery room:</strong> nurses will check you closely until you are comfortable, and then take you back to your room.</li>
 </ol>
 <h3>After the operation</h3>
@@ -205,10 +205,10 @@ GUIDES8 = [
 <h2>Blood thinners</h2>
 <p>Blood thinners increase bleeding during surgery and can affect whether a spinal anaesthetic is safe, so most need to be stopped for a short time. How long depends on the medicine, why you take it, and how well your kidneys work.</p>
 <ul>
-<li><strong>Warfarin:</strong> usually stopped about 5 days before surgery, with a blood test (INR) before the operation. Some people at high risk of clots need injections while the warfarin is stopped.</li>
-<li><strong>Apixaban, rivaroxaban, edoxaban and dabigatran:</strong> usually stopped 1 to 3 days before surgery, and sometimes longer if your kidney function is reduced.</li>
-<li><strong>Clopidogrel, prasugrel and ticagrelor:</strong> usually stopped 5 to 7 days before surgery. If you have had a heart stent, this is always checked with your cardiologist first.</li>
-<li><strong>Aspirin:</strong> if you take it for your heart or after a stroke, it is often continued. [[Please confirm your usual practice for aspirin.]]</li>
+<li><strong>Aspirin:</strong> usually continued.</li>
+<li><strong>Clopidogrel:</strong> usually switched to aspirin before surgery. You will be told when. If you take prasugrel or ticagrelor, or have had a heart stent, this is always checked with your cardiologist first.</li>
+<li><strong>Apixaban, rivaroxaban, edoxaban and dabigatran:</strong> usually stopped 3 days before surgery.</li>
+<li><strong>Warfarin:</strong> usually stopped 4 to 5 days before surgery, and replaced with blood-thinning injections (enoxaparin) until the operation. You will have a blood test (INR) before surgery.</li>
 </ul>
 <p>After surgery, you will be given blood-thinning medicine to prevent clots, and you will be told when to restart your usual medicine. See <a href="/blood-clots-after-joint-replacement/">blood clots after a joint replacement</a>.</p>
 
@@ -224,8 +224,7 @@ GUIDES8 = [
 <p>Semaglutide (Wegovy, Ozempic) and tirzepatide (Mounjaro) are GLP-1 medicines. They slow down how quickly your stomach empties, so food can stay in your stomach for longer than usual, even after normal fasting. During an anaesthetic, this can increase the risk of stomach contents getting into the lungs.</p>
 <ul>
 <li><strong>Always tell us you take one</strong>, even if you buy it privately or online. The UK medicines regulator (MHRA) asks every patient to tell their healthcare team and anaesthetist.</li>
-<li><strong>Do not stop it on your own.</strong> Current UK advice is to keep taking it unless you are told otherwise. Stopping it suddenly can raise your blood sugar if you have diabetes, and missing a week or two may not make your stomach empty any faster.</li>
-<li>You may be asked to have <strong>only clear fluids for 24 hours</strong> before your operation, as well as the usual fasting. [[Please confirm Nuffield Ipswich&rsquo;s current GLP-1 protocol.]]</li>
+<li><strong>It is usually continued until a week before your operation</strong>, and then stopped. Please check this with us at your pre-assessment, especially if you take it for diabetes, as your blood sugar will need to be watched.</li>
 <li>A spinal anaesthetic, where you stay awake or lightly sedated, may be suggested, as it lowers the risk.</li>
 </ul>
 <p>Losing weight before surgery can make the operation and recovery easier. If you are using one of these medicines to lose weight before your joint replacement, please tell me at your consultation, so we can plan the timing together. See <a href="/joint-replacement-if-overweight/">joint replacement if you are overweight</a>.</p>
@@ -234,7 +233,7 @@ GUIDES8 = [
 <p>Medicines containing oestrogen slightly increase the risk of blood clots.</p>
 <ul>
 <li><strong>The combined contraceptive pill</strong> is usually stopped 4 weeks before a joint replacement. Please use another form of contraception during this time.</li>
-<li><strong>HRT:</strong> many women can continue their HRT, especially patches, gels or sprays, which carry little or no extra risk of clots. You will be given blood-thinning medicine after surgery in any case. If you take HRT tablets, or have had a clot before, we will discuss whether to pause them. [[Please confirm your preferred advice on HRT.]]</li>
+<li><strong>HRT:</strong> many women can continue their HRT, especially patches, gels or sprays, which carry little or no extra risk of clots. You will be given blood-thinning medicine after surgery in any case. If you take HRT tablets, or have had a clot before, we will discuss whether to pause them.</li>
 </ul>
 
 <h2>Arthritis and immune medicines</h2>
@@ -242,7 +241,7 @@ GUIDES8 = [
 <li><strong>Methotrexate</strong> is usually continued.</li>
 <li><strong>Biologic medicines</strong> (such as adalimumab or etanercept) are usually paused so that the operation is timed at the end of a dosing cycle, and restarted once the wound has healed. This is agreed with your rheumatologist.</li>
 <li><strong>Steroid tablets</strong> (such as prednisolone) <strong>must not be stopped suddenly</strong>. You may need extra steroid around the time of surgery.</li>
-<li><strong>Anti-inflammatory painkillers</strong> (such as ibuprofen or naproxen): [[you may be asked to stop these a few days before surgery; please confirm]].</li>
+<li><strong>Anti-inflammatory painkillers</strong> (such as ibuprofen or naproxen): these are stopped before surgery if possible. You will be told when.</li>
 </ul>
 
 <h2>Other medicines</h2>
@@ -344,7 +343,7 @@ GUIDES8 = [
 <tr><td>After about 6 weeks</td><td>Most daily activities, and driving once you can make an emergency stop</td><td>Heavier jobs, for a while longer</td></tr>
 </tbody>
 </table>
-<p>If you live alone, you can usually still manage, but it helps to have someone stay for the first few nights, or to arrange daily visits. If you are going home on the day of surgery or the next day, for example after a partial knee replacement, a responsible adult should stay with you for the first 24 hours after your anaesthetic. [[Please confirm.]]</p>
+<p>If you live alone, you can usually still manage, but it helps to have someone stay for the first few nights, or to arrange daily visits.</p>
 
 <h2>Getting your home ready</h2>
 <ul>
