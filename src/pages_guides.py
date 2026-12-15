@@ -283,17 +283,37 @@ GUIDES = [
 "nav": "Private replacement costs",
 "group": "guides",
 "card": "What you pay for, how fixed-price packages work, and using insurance.",
-"title": "Private Hip and Knee Replacement Cost in Ipswich | Mr Krishna Boddu",
-"description": "How much a private hip or knee replacement costs at Nuffield Health Ipswich, what a fixed-price package includes, consultation fees, insurance and finance options.",
+"title": "How Much Does a Private Hip or Knee Replacement Cost? | Mr Krishna Boddu, Ipswich",
+"description": "How much does a private hip or knee replacement cost? Current all-inclusive prices at Nuffield Health Ipswich, what affects the price, what a package includes, questions to ask, insurance and finance.",
 "h1": "How much does a private hip or knee replacement cost?",
 "lead": "A consultation with me costs &pound;200. For surgery, Nuffield Health Ipswich's all-inclusive guide price is %PRICE_HIP% for a hip replacement, %PRICE_KNEE% for a knee replacement and %PRICE_PKR% for a partial knee replacement. Prices can change, so please check the current price with the hospital. You will know your fixed, all-inclusive price before you decide.",
 "about": ("MedicalProcedure", "Joint replacement"),
-"reviewed": (REVIEWED_GUIDES, REVIEWED_GUIDES_ISO),
-"lastmod": "2026-11-28",
+"reviewed": ("15 December 2026", "2026-12-15"),
 "body": """
 <h2>All-inclusive guide prices for surgery</h2>
 %GUIDE_PRICE_TABLE%
 <div class="cta-row"><a class="btn" href="%BOOK_URL%">Book online</a><a class="btn btn-outline" href="tel:%SEC_PHONE_TEL%">Ask Daniela about fees</a></div>
+
+<h2>What affects the price?</h2>
+<ul>
+<li><strong>What is included:</strong> some hospitals quote one all-inclusive price, while others charge separately for the surgeon, the anaesthetist and the hospital. Check whether consultations, scans, tests, physiotherapy and follow-up are included.</li>
+<li><strong>Aftercare:</strong> some packages cover complications and aftercare for a limited time only. Ask what happens, and what you would pay, if you need further treatment.</li>
+<li><strong>Your health:</strong> extra tests, or a longer stay because of other health conditions, can add to the cost.</li>
+<li><strong>Robotic surgery:</strong> some hospitals charge more for robotic-assisted surgery. Recent trials have not shown better results for routine use. See <a href="/robotic-hip-and-knee-replacement/">robotic-assisted surgery</a>.</li>
+<li><strong>Finance:</strong> paying in instalments with interest can add a lot to the total. Interest-free options cost less.</li>
+</ul>
+
+<h2>Questions to ask when you compare prices</h2>
+<ol>
+<li>Is this a fixed, all-inclusive price, and what exactly does it include?</li>
+<li>Are the surgeon&rsquo;s and anaesthetist&rsquo;s fees included?</li>
+<li>Are the first consultation, X-rays and pre-operative tests included?</li>
+<li>How long does the aftercare cover last, and does it include complications?</li>
+<li>How many of these operations does the surgeon do, and what are their results? See <a href="/outcomes-reviews/">my outcomes and patient reviews</a>.</li>
+</ol>
+
+<h2>Prices at Nuffield Health Ipswich</h2>
+<p>Nuffield Health Ipswich&rsquo;s guide prices above are all-inclusive. The details are below.</p>
 
 <h2>The steps and what each costs</h2>
 <table>

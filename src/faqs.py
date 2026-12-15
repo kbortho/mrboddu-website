@@ -69,4 +69,16 @@ FAQS = {
    "Some can. Repairs heal best in younger patients and in tears near the outer edge of the meniscus. Where a tear cannot be repaired, I trim the torn part and keep as much healthy meniscus as possible."),
   COST,
 ],
+"private-hip-and-knee-replacement-cost": [
+  ("How much is a private hip replacement?",
+   "At Nuffield Health Ipswich, the all-inclusive guide price for a hip replacement is %PRICE_HIP%. Prices can change, so please check the current price with the hospital. A new consultation with me costs &pound;200."),
+  ("How much is a private knee replacement?",
+   "At Nuffield Health Ipswich, the all-inclusive guide prices are %PRICE_KNEE% for a knee replacement and %PRICE_PKR% for a partial knee replacement. Prices can change, so please check the current price with the hospital."),
+  ("Is the consultation included in the price?",
+   "Usually not. A new consultation with me costs &pound;200, and X-rays or scans are charged separately by the hospital. The surgery price covers your pre-assessment, operation, hospital stay and care after you go home."),
+  ("Will my health insurance pay for a hip or knee replacement?",
+   'Most policies cover joint replacement if it is needed, but check your cover and get a pre-authorisation number before your consultation. See <a href="/fees-insurance/">fees and insurance</a>.'),
+  ("Can I spread the cost?",
+   "Nuffield Health offers a 0% personal medical loan over 10, 12 or 24 months for self-paying patients. Please check the current terms with the hospital."),
+],
 }
