@@ -51,7 +51,7 @@ GUIDES8 = [
 </ul>
 
 <h2>The main risks, with numbers</h2>
-<p>The figures below are for people in general. Your own risk may be higher or lower.</p>
+<p>This is not a complete list of every possible risk, but it covers the main ones. The figures below are for people in general, and your own risk may be higher or lower.</p>
 <table>
 <thead><tr><th scope="col">Risk</th><th scope="col">How common</th></tr></thead>
 <tbody>
@@ -60,7 +60,7 @@ GUIDES8 = [
 <tr><td>Dislocation (hip replacement)</td><td>About 1 in 100 or fewer in large studies</td></tr>
 <tr><td>Troublesome long-term pain</td><td>About 1 in 10 after a hip replacement, and up to 2 in 10 after a knee replacement</td></tr>
 <tr><td>Nerve injury causing weakness</td><td>Less than 1 in 100</td></tr>
-<tr><td>Needing a repeat operation (revision) within 15 years</td><td>About 5 in 100 with the implants I use</td></tr>
+<tr><td>Needing a repeat operation (revision) within 15 years</td><td>Less than 5 in 100 with the implants I use</td></tr>
 <tr><td>Death in the first 6 to 12 weeks</td><td>About 2 to 3 in 1,000, mostly in older people with other serious illnesses</td></tr>
 </tbody>
 </table>
