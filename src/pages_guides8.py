@@ -433,7 +433,7 @@ GUIDES8 = [
 <p>In a standard hip replacement, the ball at the top of the thigh bone is removed and replaced with a stem inside the bone, a new ball and a new socket. In hip resurfacing, the ball is kept. It is shaped and covered with a metal or ceramic cap, which moves in a matching cup in the socket.</p>
 <div class="figure-pair">
 <figure class="diagram"><img src="/assets/ceramic-resurfacing-implant.jpg" width="800" height="450" alt="A ceramic hip resurfacing component: a smooth pale pink ceramic bearing surface with a rough grey coated outer surface." loading="lazy"><figcaption>Part of a ceramic hip resurfacing implant. Only the surfaces of the joint are replaced.</figcaption></figure>
-<figure class="diagram"><img src="/assets/hip-replacement-assembled.jpg" width="800" height="419" alt="An assembled total hip replacement: a titanium cup with a white polyethylene liner, a ball, and a stem that fits inside the thigh bone." loading="lazy"><figcaption>A total hip replacement, as I use it: cup, liner, ball and stem.</figcaption></figure>
+<figure class="diagram"><img src="/assets/hip-replacement-assembled.jpg" width="800" height="419" alt="An assembled total hip replacement: a titanium cup with a white polyethylene liner, a ball, and a stem that fits inside the thigh bone." loading="lazy"><figcaption>A total hip replacement: cup, liner, ball and stem.</figcaption></figure>
 </div>
 <p>The possible advantages are:</p>
 <ul>
