@@ -199,3 +199,8 @@ details[open] summary { margin-bottom: .5rem; }
 .faq h3 { margin-top: 1.2rem; }
 .pubs li { margin-bottom: .9rem; }
 .pubs .pub { margin-bottom: .2rem; }
+.figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 1.5rem; }
+.figure-pair figure.diagram { margin: 0; }
+@media (max-width: 600px) { .figure-pair { grid-template-columns: 1fr; } }
+.figure-pair { align-items: start; }
+.figure-pair figure.diagram img { width: 100%; height: 320px; object-fit: contain; background: #fff; max-width: 100%; }
