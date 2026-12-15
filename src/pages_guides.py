@@ -283,8 +283,8 @@ GUIDES = [
 "nav": "Private replacement costs",
 "group": "guides",
 "card": "What you pay for, how fixed-price packages work, and using insurance.",
-"title": "Private Hip and Knee Replacement Cost UK (2026 Prices) | Mr Krishna Boddu, Ipswich",
-"description": "How much does a private hip or knee replacement cost in the UK? Typical 2026 prices, what affects the price, what a package includes, insurance and finance, and current prices at Nuffield Health Ipswich.",
+"title": "How Much Does a Private Hip or Knee Replacement Cost? | Mr Krishna Boddu, Ipswich",
+"description": "How much does a private hip or knee replacement cost? Current all-inclusive prices at Nuffield Health Ipswich, what affects the price, what a package includes, questions to ask, insurance and finance.",
 "h1": "How much does a private hip or knee replacement cost?",
 "lead": "A consultation with me costs &pound;200. For surgery, Nuffield Health Ipswich's all-inclusive guide price is %PRICE_HIP% for a hip replacement, %PRICE_KNEE% for a knee replacement and %PRICE_PKR% for a partial knee replacement. Prices can change, so please check the current price with the hospital. You will know your fixed, all-inclusive price before you decide.",
 "about": ("MedicalProcedure", "Joint replacement"),
@@ -294,23 +294,10 @@ GUIDES = [
 %GUIDE_PRICE_TABLE%
 <div class="cta-row"><a class="btn" href="%BOOK_URL%">Book online</a><a class="btn btn-outline" href="tel:%SEC_PHONE_TEL%">Ask Daniela about fees</a></div>
 
-<h2>Typical private prices across the UK in 2026</h2>
-<p>Across the UK, a private hip or knee replacement paid for yourself usually costs between about &pound;12,000 and &pound;20,000. The price depends mainly on where you have it and what the package includes.</p>
-<table>
-<thead><tr><th scope="col">Operation</th><th scope="col">Typical UK self-pay price (Which?, 2026)</th><th scope="col">Average package price by city (PHIN, 2026)</th></tr></thead>
-<tbody>
-<tr><td>Hip replacement</td><td>About &pound;13,000 to &pound;20,000</td><td>&pound;13,847 (Glasgow) to &pound;17,540 (Cambridge)</td></tr>
-<tr><td>Knee replacement</td><td>About &pound;12,000 to &pound;18,000</td><td>&pound;14,341 (Glasgow) to &pound;18,236 (Cambridge)</td></tr>
-<tr><td>Partial knee replacement</td><td>About &pound;10,000 to &pound;14,000</td><td>Not published</td></tr>
-</tbody>
-</table>
-<p>Prices in central London are often higher, at &pound;20,000 or more. These figures are a guide only, and they do not always include the same things, so it is important to compare like with like.</p>
-
 <h2>What affects the price?</h2>
 <ul>
 <li><strong>What is included:</strong> some hospitals quote one all-inclusive price, while others charge separately for the surgeon, the anaesthetist and the hospital. Check whether consultations, scans, tests, physiotherapy and follow-up are included.</li>
 <li><strong>Aftercare:</strong> some packages cover complications and aftercare for a limited time only. Ask what happens, and what you would pay, if you need further treatment.</li>
-<li><strong>Where you have it:</strong> prices are usually higher in London and the South East.</li>
 <li><strong>Your health:</strong> extra tests, or a longer stay because of other health conditions, can add to the cost.</li>
 <li><strong>Robotic surgery:</strong> some hospitals charge more for robotic-assisted surgery. Recent trials have not shown better results for routine use. See <a href="/robotic-hip-and-knee-replacement/">robotic-assisted surgery</a>.</li>
 <li><strong>Finance:</strong> paying in instalments with interest can add a lot to the total. Interest-free options cost less.</li>
@@ -326,7 +313,7 @@ GUIDES = [
 </ol>
 
 <h2>Prices at Nuffield Health Ipswich</h2>
-<p>Nuffield Health Ipswich&rsquo;s guide prices above are all-inclusive, which is why they can look higher than prices that leave out some parts of your care. The details are below.</p>
+<p>Nuffield Health Ipswich&rsquo;s guide prices above are all-inclusive. The details are below.</p>
 
 <h2>The steps and what each costs</h2>
 <table>
@@ -372,7 +359,7 @@ GUIDES = [
 <h2>Questions about fees</h2>
 <p>My secretary, %SECRETARY%, handles my billing and can answer questions about fees and insurance on <a href="tel:%SEC_PHONE_TEL%">%SEC_PHONE%</a>. See also <a href="/fees-insurance/">fees and insurance</a>.</p>
 """,
-"sources": [NUFFIELD_PRICES, '<a href="https://www.phin.org.uk/help/average-package-prices">Private Healthcare Information Network (PHIN). Average package prices for self-pay treatment by city (data collected March 2026).</a>', '<a href="https://www.which.co.uk/reviews/private-healthcare/article/private-hip-replacement-surgery-costs-and-recovery-a9rYb1H9wbYl">Which? Private hip replacement surgery: costs and recovery explained (October 2026).</a>', '<a href="https://www.which.co.uk/reviews/private-healthcare/article/private-knee-replacement-surgery-costs-aLNoW0c7jWFo">Which? Private knee replacement surgery: is it worth the cost? (November 2026).</a>'],
+"sources": [NUFFIELD_PRICES],
 "related": ["fees-insurance", "hip-replacement", "knee-replacement", "contact"],
 },
 ]
