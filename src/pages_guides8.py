@@ -450,7 +450,7 @@ GUIDES8 = [
 <li><strong>The ASR recall:</strong> one design, the DePuy ASR resurfacing, was a major failure. It was recalled worldwide in 2010 because far more were needing a revision than expected, about 1 in 8 within the first few years in some studies. Thousands of patients needed further surgery, and it is regarded as one of the biggest implant failures in orthopaedics.</li>
 <li><strong>Revision rates overall:</strong> in the UK National Joint Registry, about 7 in 100 of the most widely used resurfacing were revised within 10 years, which is higher than for a well-proven hip replacement.</li>
 </ul>
-<p>For these reasons, metal-on-metal resurfacing is now used only in a small number of carefully selected patients, mostly younger men with larger hips.</p>
+<p>For these reasons, metal-on-metal resurfacing is rarely used now.</p>
 
 <h2>Ceramic resurfacing</h2>
 <p>Ceramic resurfacings have been developed to avoid the problems of metal wear, and to make resurfacing suitable for women and people with smaller hips. Two ceramic designs are now available in the UK:</p>
