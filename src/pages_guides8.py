@@ -423,7 +423,7 @@ GUIDES8 = [
 "body": """
 <h2>The short answer</h2>
 <ul>
-<li>Modern <strong>total hip replacements</strong> give excellent long-term results. Registry figures show that 95 in 100 hip replacements using the implants I use last more than 15 years.</li>
+<li>Modern <strong>total hip replacements</strong> give excellent long-term results. Registry figures show that, for the implants I use, 96 in 100 hip replacements last more than 20 years with a cemented stem, and 96 in 100 last more than 15 years when fully uncemented.</li>
 <li>Older <strong>metal-on-metal resurfacings</strong> did well in some men, but had higher failure rates in women and caused problems from metal wear, and they are now rarely used.</li>
 <li>Newer <strong>ceramic resurfacings</strong> are promising, but the numbers are still small and the follow-up is short, so <strong>long-term results are still awaited</strong>.</li>
 <li>For these reasons, I currently recommend a modern total hip replacement rather than hip resurfacing.</li>
@@ -462,7 +462,7 @@ GUIDES8 = [
 <p>However, the National Joint Registry reports that the number of ceramic resurfacings is still small and the follow-up is short. We know from experience that an implant can look good in its first few years and still perform less well later. My own research, using National Joint Registry data, found that results in the first 3 to 5 years are a poor guide to how a hip replacement will perform at 15 years.</p>
 
 <h2>Why I recommend a total hip replacement for now</h2>
-<p>A modern total hip replacement, with well-proven implants, already gives excellent results in younger and active people. Most people return to walking, cycling, swimming, golf and many other activities, and 95 in 100 of the hip replacements I use last more than 15 years. A dislocation is uncommon, and in the last 10 years none of my patients has had a dislocation after a first-time hip replacement.</p>
+<p>A modern total hip replacement, with well-proven implants, already gives excellent results in younger and active people. Most people return to walking, cycling, swimming, golf and many other activities, and 96 in 100 of the hip replacements I use last more than 15 to 20 years, depending on how they are fixed. A dislocation is uncommon, and in the last 10 years none of my patients has had a dislocation after a first-time hip replacement.</p>
 <p>Ceramic resurfacing may turn out to be a good option, but I would like to see its long-term results first. I keep this under review as new evidence becomes available.</p>
 <p>If you are younger, see <a href="/am-i-too-young-for-a-joint-replacement/">am I too young for a joint replacement?</a> and <a href="/which-hip-replacement-implant/">which hip replacement implant is best?</a></p>
 
