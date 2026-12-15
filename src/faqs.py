@@ -11,7 +11,7 @@ FAQS = {
   ("How long does recovery take?",
    'Most people drive again after about 6 weeks and are back to most everyday activities within 3 months. Full recovery can take up to 12 months. See <a href="/hip-replacement-recovery/">recovery after a hip replacement</a>.'),
   ("How long does a hip replacement last?",
-   'For the implants I use, National Joint Registry figures show that 96 in 100 last more than 20 years when the stem is cemented (a hybrid hip), and 96 in 100 last more than 15 years when fully uncemented. See <a href="/how-long-do-hip-and-knee-replacements-last/">how long replacements last</a>.'),
+   'For the implants I use, National Joint Registry figures show that 96 in 100 last more than 20 years with an uncemented cup and a cemented stem (a hybrid hip), and 96 in 100 last more than 15 years when fully uncemented. See <a href="/how-long-do-hip-and-knee-replacements-last/">how long replacements last</a>.'),
   COST,
   ("Do I need a robotic hip replacement?",
    'Usually not. I am trained in Mako robotic-assisted surgery, but recent trials and registry studies have not shown better results for routine use. It may help in some complex cases. See <a href="/robotic-hip-and-knee-replacement/">robotic-assisted surgery</a>.'),
