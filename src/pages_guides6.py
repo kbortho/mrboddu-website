@@ -276,6 +276,11 @@ GUIDES6 = [
 <li>A fever, shivering or feeling generally unwell</li>
 </ul>
 <p>Do not start antibiotics before you have been assessed, unless a doctor has advised it. In an emergency, call 999.</p>
+
+<div class="callout">
+<p><strong>Need a hip or knee opinion?</strong></p>
+<p>I see patients with hip and knee problems, including joint replacements that are not settling as expected, at my clinic at Nuffield Health Ipswich. You can <a href="%BOOK_URL%">book online</a> or <a href="/contact/">contact my secretary</a>. If you have a concern about your wound after recent surgery, please contact the team who did your operation first.</p>
+</div>
 """,
 "sources": [NICE_125, NICE_157],
 "related": ["hip-replacement-recovery", "knee-replacement-recovery", "swelling-after-knee-replacement", "why-do-joint-replacements-fail"],
