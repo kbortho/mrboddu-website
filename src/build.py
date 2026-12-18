@@ -134,7 +134,7 @@ def consent_tag():
     if not C.GOOGLE_ADS_ID:
         return ""
     a = lambda v: html.escape(v, quote=True)
-    return f'<script src="/consent.js" data-ads="{a(C.GOOGLE_ADS_ID)}" data-book="{a(C.ADS_LABEL_BOOK)}" data-call="{a(C.ADS_LABEL_CALL)}" data-uet="{a(C.MS_UET_ID)}"></script>'
+    return f'<script src="/consent.js" data-ads="{a(C.GOOGLE_ADS_ID)}" data-aw="{a(C.GOOGLE_ADS_AW_ID)}" data-gt="{a(C.GOOGLE_ADS_TAG)}" data-book="{a(C.ADS_LABEL_BOOK)}" data-call="{a(C.ADS_LABEL_CALL)}" data-uet="{a(C.MS_UET_ID)}"></script>'
 
 NUFF_RE = re.compile(r"Nuffield Health Ipswich(?: Hospital)?")
 def link_nuffield(main):
