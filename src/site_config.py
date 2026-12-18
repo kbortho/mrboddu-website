@@ -48,11 +48,11 @@ REVIEWED_ISO = "2026-11-01"
 # Google tag ID (Google Analytics "G-..." or Ads "AW-..."). Empty = no tag, no banner, cookie-free site.
 GOOGLE_ADS_ID = "G-3SSR5WV2NC"
 # Google Ads tag ID ("AW-..."), loaded on every page alongside GA4 after cookie Accept. Empty = GA4 only.
-GOOGLE_ADS_AW_ID = ""
+GOOGLE_ADS_AW_ID = "AW-18464347735"
 # The Google tag Google Ads created for that conversion ("GTM-..."), loaded on every page after cookie Accept. Empty = off.
-GOOGLE_ADS_TAG = "GTM-TJV8BBTX"
+GOOGLE_ADS_TAG = ""  # was GTM-TJV8BBTX; not needed, the AW- config above loads the same Google Ads tag
 # Google Ads conversion labels (need an AW- ID above; the part after the "/" in send_to). GA4 events are still sent as well.
-ADS_LABEL_BOOK = ""   # click on "Book online"
+ADS_LABEL_BOOK = "2mB8CPC_ts8dENesvuRE"   # click on "Book online"
 ADS_LABEL_CALL = ""   # click on a phone number
 # Microsoft Advertising UET tag ID. Loads only after cookie Accept, like the Google tag. Empty = off.
 MS_UET_ID = "97293943"
