@@ -2,6 +2,7 @@
 # Items in  are for Mr Boddu to confirm and must be unmarked before publishing.
 
 REVIEWED8 = ("12 November 2026", "2026-11-12")
+REVIEWED_DEC18 = ("18 December 2026", "2026-12-18")
 
 DESTEIGER_18 = '<a href="https://doi.org/10.2106/JBJS.17.01221">de Steiger R, Lorimer M, Graves SE. Cross-linked polyethylene for total hip arthroplasty markedly reduces revision surgery at 16 years. J Bone Joint Surg Am 2018;100:1281&ndash;8.</a>'
 AOANJRR_26H = '<a href="https://registry.aoa.org.au/annual-reports-2026">Australian Orthopaedic Association National Joint Replacement Registry. Hip, Knee and Shoulder Arthroplasty Annual Report 2026: Executive summary: lifetime risk of revision by fixation. Adelaide: AOA, 2026.</a>'
@@ -20,6 +21,8 @@ NICE_180 = '<a href="https://www.nice.org.uk/guidance/ng180">NICE guideline NG18
 NICE_157B = '<a href="https://www.nice.org.uk/guidance/ng157">NICE guideline NG157: Joint replacement (primary): hip, knee and shoulder (2020).</a>'
 BASK_19 = '<a href="https://doi.org/10.1302/0301-620X.101B6.BJJ-2019-0126.R1">Abram SGF, Beard DJ, Price AJ; BASK Meniscal Working Group. Arthroscopic meniscal surgery: a national society treatment guideline and consensus statement. Bone Joint J 2019;101-B:652&ndash;9.</a>'
 SPANG_18 = '<a href="https://doi.org/10.1136/bmjsem-2016-000212">Spang RC 3rd et al. Rehabilitation following meniscal repair: a systematic review. BMJ Open Sport Exerc Med 2018;4:e000212.</a>'
+HOWARD_17 = '<a href="https://doi.org/10.1302/0301-620X.99B8.BJJ-2017-0019.R1">Howard DP, Wall PDH, Fernandez MA, Parsons H, Howard PW. Ceramic-on-ceramic bearing fractures in total hip arthroplasty: an analysis of data from the National Joint Registry. Bone Joint J 2017;99-B:1012&ndash;9.</a>'
+OWEN_14 = '<a href="https://doi.org/10.1302/0301-620X.96B2.32784">Owen DH, Russell NC, Smith PN, Walter WL. An estimation of the incidence of squeaking and revision surgery for squeaking in ceramic-on-ceramic total hip replacement: a meta-analysis and report from the Australian Orthopaedic Association National Joint Registry. Bone Joint J 2014;96-B:181&ndash;7.</a>'
 NEPPLE_12 = '<a href="https://doi.org/10.2106/JBJS.K.01584">Nepple JJ, Dunn WR, Wright RW. Meniscal repair outcomes at greater than five years: a systematic literature review and meta-analysis. J Bone Joint Surg Am 2012;94:2222&ndash;7.</a>'
 
 GUIDES7 = [
@@ -28,12 +31,12 @@ GUIDES7 = [
 "nav": "Which hip replacement implant?",
 "group": "guides",
 "card": "Ceramic, metal, cemented or uncemented: how I choose the parts for your new hip.",
-"title": "Which Hip Replacement Implant Is Best? | Mr Krishna Boddu, Ipswich",
-"description": "Which hip replacement implant is best? Ceramic or metal heads, cross-linked polyethylene, cemented or uncemented stems, and how I choose the implants for each patient. Mr Krishna Boddu, Ipswich, Suffolk.",
+"title": "Which Hip Replacement Implant Is Best? Ceramic, Titanium or Plastic?",
+"description": "Ceramic, titanium or plastic? A consultant hip surgeon explains the types of hip implant, what they're made of and what matters most when choosing.",
 "h1": "Which hip replacement implant is best?",
 "lead": "A hip replacement has four main parts, and there are many brands and materials to choose from. There is no single &ldquo;best&rdquo; implant for everyone. What matters most is choosing well-proven parts with a long track record, and fixing them in the way that suits your bone. Here is how I make that choice.",
 "about": ("MedicalProcedure", "Total hip replacement implant choice"),
-"reviewed": REVIEWED8,
+"reviewed": REVIEWED_DEC18,
 "body": """
 <h2>The short answer</h2>
 <ul>
@@ -49,7 +52,29 @@ GUIDES7 = [
 <li><strong>The stem:</strong> fixed into the thigh bone.</li>
 <li><strong>The ball (head):</strong> fits on top of the stem and moves inside the liner.</li>
 </ul>
+<figure class="diagram"><img src="/assets/hip-replacement-labelled.svg" width="560" height="500" alt="Labelled diagram of a hip replacement in the pelvis and thigh bone. A titanium-alloy cup is fixed into the socket of the pelvis, with a polyethylene liner inside it. A ceramic ball sits in the liner, on top of a stem fixed inside the thigh bone." loading="lazy"><figcaption>How the four parts fit together in a hip replacement.</figcaption></figure>
 <figure class="diagram"><img src="/assets/hip-implant-parts.jpg" width="1127" height="312" alt="Four hip replacement parts: a metal cup with a rough outer surface, a white polyethylene liner, a polished metal ball and a pink ceramic ball." loading="lazy"><figcaption>From left: the titanium-alloy cup, the cross-linked polyethylene liner, a metal ball and a ceramic ball.</figcaption></figure>
+
+<h2>Ceramic, titanium or plastic?</h2>
+<p>This is one of the commonest questions I am asked, but these materials are not alternatives to each other. They do different jobs in the same hip:</p>
+<ul>
+<li><strong>Titanium alloy</strong> is used for the parts fixed to your bone, the cup and (usually) the stem, because it is strong, light and bone grows well onto its rough coated surface.</li>
+<li><strong>Ceramic</strong> is used for the ball, the part that moves, because it is very hard and smooth and wears very little.</li>
+<li><strong>Plastic</strong> (cross-linked polyethylene, a toughened plastic) is used for the liner, the new socket surface that the ball moves in.</li>
+</ul>
+<p>Most of my patients have all three: a titanium-alloy cup and stem, a ceramic ball and a plastic liner.</p>
+
+<h2>Hip implant materials compared</h2>
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Material</th><th scope="col">Where it is used</th><th scope="col">Strengths</th><th scope="col">Things to know</th></tr></thead>
+<tbody>
+<tr><th scope="row">Titanium alloy</th><td>The cup, and uncemented stems</td><td>Strong and light. Bone grows onto its rough, coated surface and holds it firmly.</td><td>Not used for the moving surfaces, because it would wear.</td></tr>
+<tr><th scope="row">Ceramic</th><td>The ball, and sometimes the liner</td><td>Very hard, smooth and scratch-resistant, so it wears very little.</td><td>Modern ceramics are very strong, and breakage is very rare. A ceramic ball in a ceramic liner can occasionally squeak.</td></tr>
+<tr><th scope="row">Cross-linked polyethylene (a toughened plastic)</th><td>The liner</td><td>Wears much more slowly than older polyethylene, and has an excellent long-term record.</td><td>Works with a ceramic or metal ball.</td></tr>
+<tr><th scope="row">Cobalt-chrome or stainless steel (metal)</th><td>Metal balls, and polished cemented stems</td><td>Strong, and well proven over many years.</td><td>A metal ball is a good choice with a polyethylene liner. Metal-on-metal bearings are no longer used.</td></tr>
+<tr><th scope="row">Bone cement (acrylic)</th><td>Fixing a cemented stem</td><td>Sets hard within minutes and grips softer bone well.</td><td>Used when the bone is not strong enough for an uncemented stem.</td></tr>
+</tbody>
+</table></div>
 
 <h2>The bearing: ceramic on cross-linked polyethylene</h2>
 <p>The ball and liner rub against each other with every step, so the materials matter. The main choices are a ceramic or metal ball, and a polyethylene (a very hard-wearing plastic) or ceramic liner.</p>
@@ -86,7 +111,7 @@ GUIDES7 = [
 <h2>Talking it through</h2>
 <p>At your consultation, I will look at your X-rays and explain which implants I recommend for you, and why. You are always welcome to ask about the implants and their track record.</p>
 """,
-"sources": [NJR_23, NJR_22, BODDU_HIP23, AOANJRR_26H, MORLOCK_24, DESTEIGER_18, NICE_157B],
+"sources": [NJR_23, NJR_22, BODDU_HIP23, AOANJRR_26H, MORLOCK_24, DESTEIGER_18, HOWARD_17, OWEN_14, NICE_157B],
 "related": ["hip-replacement", "how-long-do-hip-and-knee-replacements-last", "anterior-or-posterior-approach-hip-replacement", "robotic-hip-and-knee-replacement"],
 },
 {
@@ -146,12 +171,12 @@ GUIDES7 = [
 "nav": "Do both of your hips need replacing?",
 "group": "guides",
 "card": "Why I replace one hip at a time, and how long to wait before the second.",
-"title": "Both Hips Need Replacing: One at a Time or Together? | Mr Krishna Boddu, Ipswich",
-"description": "Do both of your hips need replacing? Why I replace one hip at a time, which hip comes first, and how long to wait before the second operation. Mr Krishna Boddu, Ipswich, Suffolk.",
-"h1": "Do both of your hips need replacing?",
+"title": "Both Hips Need Replacing? Together or Separately | Mr Boddu",
+"description": "Should both hips be replaced at once or in two operations? A consultant surgeon explains safety, recovery, cost and how long to wait between them.",
+"h1": "Both hips need replacing: together or separately?",
 "lead": "Arthritis often affects both hips. If both are bad enough to need replacing, they can be replaced in two separate operations (&ldquo;staged&rdquo;) or in one operation (&ldquo;simultaneous&rdquo;). I replace one hip at a time, because it is the safer option for most people.",
 "about": ("MedicalProcedure", "Bilateral total hip replacement"),
-"reviewed": REVIEWED8,
+"reviewed": REVIEWED_DEC18,
 "body": """
 <h2>The short answer</h2>
 <ul>
@@ -160,7 +185,8 @@ GUIDES7 = [
 <li>Most people have the second hip replaced at least 3 months after the first, once they have recovered well.</li>
 </ul>
 
-<h2>What the research shows</h2>
+<h2>Is a double hip replacement riskier?</h2>
+<p>Yes, for most people. Having both hips replaced in one operation (a &ldquo;double&rdquo; or simultaneous bilateral hip replacement) means a longer operation and anaesthetic, and more strain on the heart and lungs. The research shows the extra risk:</p>
 <ul>
 <li>A study using national hospital data from England compared people who had both hips replaced in one operation with those who had them replaced in two operations. The one-operation group had a higher risk of blood clots in the lungs, heart attack, kidney problems, chest infection and death in hospital, even though they were younger on average.</li>
 <li>A 2022 review of more than 100,000 patients found that having both hips replaced together reduced the total hospital stay and cost, but increased the risk of blood clots in the lungs and of fractures around the implant.</li>
@@ -178,10 +204,10 @@ GUIDES7 = [
 <h2>Which hip first?</h2>
 <p>I usually replace the more painful or more damaged hip first. We will decide together, based on your symptoms, your examination and your X-rays.</p>
 
-<h2>How long between the two operations?</h2>
+<h2>How long to wait between the two hip operations</h2>
 <p>There is no fixed rule. I usually recommend waiting until you have recovered well from the first operation, which is usually at least 3 months. By then, most people are walking without sticks and have regained much of their strength. Some people prefer to wait longer, which is fine. If you had a complication after the first operation, such as a wound problem or a blood clot, we will discuss whether you need extra precautions for the second.</p>
 
-<h2>Planning ahead</h2>
+<h2>Planning ahead: insurance and cost</h2>
 <ul>
 <li>We can plan both operations at your consultation, so you know what to expect.</li>
 <li>If you have private medical insurance, please check with your insurer how they authorise a second operation, as each one may need its own pre-authorisation.</li>
