@@ -1,6 +1,6 @@
 /* Cookie consent for the Google tag (Analytics/Ads) and the Microsoft Advertising UET tag. Both load only after the visitor clicks Accept. */
 (function () {
-  var s = document.currentScript, ID = s.dataset.ads, BOOK = s.dataset.book, CALL = s.dataset.call, UETID = s.dataset.uet || "", KEY = "mb-consent";
+  var s = document.currentScript, ID = s.dataset.ads, AW = s.dataset.aw || (ID.indexOf("AW-") === 0 ? ID : ""), BOOK = s.dataset.book, CALL = s.dataset.call, UETID = s.dataset.uet || "", KEY = "mb-consent";
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   var loaded = false;
@@ -10,6 +10,7 @@
     window.gtag = function () { dataLayer.push(arguments); };
     gtag("consent", "default", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "denied", analytics_storage: "granted" });
     gtag("js", new Date()); gtag("config", ID);
+    if (AW && AW !== ID) gtag("config", AW); /* Google Ads tag on every page */
     var t = document.createElement("script"); t.async = true;
     t.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(ID);
     document.head.appendChild(t);
@@ -29,8 +30,9 @@
     var p = { transport_type: "beacon" };
     if (done) { var called = false; p.event_callback = function () { if (!called) { called = true; done(); } }; setTimeout(p.event_callback, 600); }
     if (UETID && window.uetq) window.uetq.push("event", name, {});
-    if (label && ID.indexOf("AW-") === 0) { p.send_to = ID + "/" + label; gtag("event", "conversion", p); }
-    else gtag("event", name, p);
+    if (ID !== AW) gtag("event", name, p); /* GA4 event (also imported into Google Ads) */
+    if (label && AW) gtag("event", "conversion", { send_to: AW + "/" + label, transport_type: "beacon" }); /* Google Ads conversion */
+    else if (ID === AW) gtag("event", name, p);
     return true;
   }
   document.addEventListener("click", function (e) {

@@ -47,7 +47,9 @@ REVIEWED = "1 November 2026"  # date Mr Boddu approved the clinical pages
 REVIEWED_ISO = "2026-11-01"
 # Google tag ID (Google Analytics "G-..." or Ads "AW-..."). Empty = no tag, no banner, cookie-free site.
 GOOGLE_ADS_ID = "G-3SSR5WV2NC"
-# Optional Google Ads conversion labels (need an AW- ID; with a G- ID clicks are sent as GA4 events) (the part after the "/" in send_to)
+# Google Ads tag ID ("AW-..."), loaded on every page alongside GA4 after cookie Accept. Empty = GA4 only.
+GOOGLE_ADS_AW_ID = ""
+# Google Ads conversion labels (need an AW- ID above; the part after the "/" in send_to). GA4 events are still sent as well.
 ADS_LABEL_BOOK = ""   # click on "Book online"
 ADS_LABEL_CALL = ""   # click on a phone number
 # Microsoft Advertising UET tag ID. Loads only after cookie Accept, like the Google tag. Empty = off.
