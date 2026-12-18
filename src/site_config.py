@@ -49,6 +49,8 @@ REVIEWED_ISO = "2026-11-01"
 GOOGLE_ADS_ID = "G-3SSR5WV2NC"
 # Google Ads tag ID ("AW-..."), loaded on every page alongside GA4 after cookie Accept. Empty = GA4 only.
 GOOGLE_ADS_AW_ID = ""
+# The Google tag Google Ads created for that conversion ("GTM-..."), loaded on every page after cookie Accept. Empty = off.
+GOOGLE_ADS_TAG = "GTM-TJV8BBTX"
 # Google Ads conversion labels (need an AW- ID above; the part after the "/" in send_to). GA4 events are still sent as well.
 ADS_LABEL_BOOK = ""   # click on "Book online"
 ADS_LABEL_CALL = ""   # click on a phone number
