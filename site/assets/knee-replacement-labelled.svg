@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="klt kld">
 <title id="klt">Labelled diagram of a total knee replacement</title>
-<desc id="kld">Side view of a right knee with a total knee replacement. A curved cobalt-chrome part covers the end of the thigh bone. A metal tray with a short stem is fixed to the top of the shin bone. A cross-linked polyethylene insert sits on the tray, and the thigh-bone part moves on it. The kneecap, at the front, is usually the patient's own.</desc>
+<desc id="kld">Side view of a right knee (front of the knee on the left) with a total knee replacement. A curved cobalt-chrome part covers the end of the thigh bone. A metal tray with a short stem is fixed to the top of the shin bone. A cross-linked polyethylene insert sits on the tray, and the thigh-bone part moves on it. The kneecap, at the front, is usually the patient's own.</desc>
 <style>
 .bone{fill:#f6f1e7;stroke:#12304d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
 .met0{fill:none;stroke:#12304d;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
@@ -21,16 +21,16 @@
 <path class="met0" d="M139,160 C134,250 152,290 190,298 C232,306 272,286 272,240 C271,222 266,206 258,194"/>
 <path class="met1" d="M139,160 C134,250 152,290 190,298 C232,306 272,286 272,240 C271,222 266,206 258,194"/>
 <!-- shin bone -->
-<path class="bone" d="M150,326 L280,326 C282,350 260,364 250,380 L246,488 L182,488 L180,380 C170,364 148,350 150,326 Z"/>
+<path class="bone" d="M148,326 L278,326 C280,350 262,364 252,380 L246,488 L186,488 L182,404 C176,392 152,382 148,356 Z"/>
 <text class="g" x="262" y="452">Shin bone</text><text class="g" x="262" y="470">(tibia)</text>
 <!-- tray and keel -->
-<path class="ti" d="M200,330 L232,330 L226,388 L206,388 Z"/>
-<rect class="ti" x="152" y="318" width="126" height="10" rx="2"/>
+<path class="ti" d="M200,330 L226,330 L220,386 L206,386 Z"/>
+<rect class="ti" x="148" y="318" width="130" height="10" rx="2"/>
 <!-- polyethylene insert -->
-<path class="pe" d="M158,318 L158,304 C180,312 200,312 214,306 C230,312 252,312 272,304 L272,318 Z"/>
+<path class="pe" d="M152,318 L152,296 Q206,320 274,296 L274,318 Z"/>
 <!-- kneecap and tendons -->
 <path class="tend" d="M116,186 L134,126"/>
-<path class="tend" d="M108,262 L166,372"/>
+<path class="tend" d="M108,262 L158,384"/>
 <ellipse class="bone" cx="110" cy="222" rx="16" ry="38"/>
 <!-- labels -->
 <circle class="dot" cx="104" cy="196" r="4"/>
