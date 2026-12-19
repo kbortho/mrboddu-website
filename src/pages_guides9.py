@@ -26,7 +26,7 @@ GUIDES9 = [
 <h2>The short answer</h2>
 <ul>
 <li>For a <strong>total knee replacement</strong> at Nuffield Health Ipswich, I routinely use the Triathlon knee (Stryker). The parts fixed to the bones are made of <strong>cobalt-chrome</strong> metal, with an insert made of <strong>cross-linked polyethylene</strong>, a toughened plastic.</li>
-<li>For most <strong>partial knee replacements</strong>, I use the Physica ZUK knee (Enovis). It replaces only the worn side of the knee, with a <strong>cobalt-chrome</strong> part, a <strong>titanium-alloy</strong> tray and a <strong>polyethylene</strong> insert.</li>
+<li>For most <strong>partial knee replacements</strong>, I use the Physica ZUK knee (Enovis). It replaces only the worn side of the knee, with <strong>cobalt-chrome</strong> metal parts and a <strong>polyethylene</strong> insert.</li>
 <li>Both are fixed to the bone with <strong>bone cement</strong>, and both have a long, proven track record in the UK National Joint Registry.</li>
 <li>The back of the kneecap is <strong>rarely resurfaced</strong>.</li>
 </ul>
@@ -46,7 +46,6 @@ GUIDES9 = [
 <thead><tr><th scope="col">Material</th><th scope="col">Where it is used</th><th scope="col">Strengths</th><th scope="col">Things to know</th></tr></thead>
 <tbody>
 <tr><th scope="row">Cobalt-chrome (a metal alloy)</th><td>The thigh-bone part and the shin-bone tray</td><td>Very strong and hard, and can be polished very smooth, so it wears the plastic insert very little.</td><td>The most widely used metal for these parts, with a very long track record.</td></tr>
-<tr><th scope="row">Titanium alloy</th><td>The shin-bone tray of the partial knee I use, fixed with bone cement</td><td>Strong and light.</td><td>Not used for the curved surface that moves, because it would wear.</td></tr>
 <tr><th scope="row">Cross-linked polyethylene (a toughened plastic)</th><td>The insert of the total knee I use, and the kneecap button if one is used</td><td>Smooth and hard-wearing. It wears more slowly than older types of polyethylene.</td><td>The insert is the part most likely to wear over many years.</td></tr>
 <tr><th scope="row">Bone cement (acrylic)</th><td>Fixing the metal parts to the bone</td><td>Sets hard within minutes, so the knee is firmly fixed from the day of surgery.</td><td>Most knee replacements in the UK are cemented, with an excellent long-term record.</td></tr>
 </tbody>
@@ -68,7 +67,7 @@ GUIDES9 = [
 <p>A <a href="/partial-knee-replacement/">partial knee replacement</a> replaces only the worn side of the knee, most often the inner (medial) side, and keeps the rest of the knee and its ligaments. For most partial knee replacements, I use the Physica ZUK knee. It has three parts:</p>
 <ul>
 <li>a curved <strong>cobalt-chrome</strong> part for the end of the thigh bone,</li>
-<li>a <strong>titanium-alloy tray</strong> for the top of the shin bone, and</li>
+<li>a <strong>cobalt-chrome tray</strong> for the top of the shin bone, and</li>
 <li>an <strong>ultra-high-molecular-weight polyethylene insert</strong> that clips into the tray and does not move within it (a &ldquo;fixed-bearing&rdquo; design).</li>
 </ul>
 <p>Both metal parts are fixed with bone cement. When I perform a partial knee replacement with <a href="/robotic-hip-and-knee-replacement/">Mako robotic assistance</a>, I use the implant designed for the robot, which is made of similar materials.</p>
