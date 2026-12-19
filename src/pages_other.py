@@ -280,7 +280,7 @@ OTHER = [
 "title": "Book an Appointment | Mr Krishna Boddu, Nuffield Health Ipswich",
 "description": "Book a private hip or knee consultation with Mr Krishna Boddu at Nuffield Health Ipswich Hospital: online booking, phone and email.",
 "h1": "Book an appointment",
-"lead": "I see patients at Nuffield Health Ipswich Hospital. You can book online, or contact my secretary, Daniela Capaldo, who can also help with insurance and self-pay questions.",
+"lead": "I see patients at Nuffield Health Ipswich Hospital. You can book online, contact my secretary, Daniela Capaldo, or ask her to call you back. She can also help with insurance and self-pay questions.",
 "nocta": True,
 "body": """
 <div class="choices">
@@ -295,6 +295,8 @@ OTHER = [
 <p><a href="tel:%SEC_PHONE_TEL%">%SEC_PHONE%</a><br><a href="mailto:%SEC_EMAIL%">%SEC_EMAIL%</a></p>
 </div>
 </div>
+
+%CALLBACK_FORM%
 
 <h2>Where I see patients</h2>
 <figure class="wide"><img src="/assets/nuffield-ipswich-800.jpg" srcset="/assets/nuffield-ipswich-800.jpg 800w, /assets/nuffield-ipswich-1360.jpg 1360w" sizes="(max-width: 820px) 100vw, 760px" width="800" height="398" alt="Nuffield Health Ipswich Hospital entrance on Foxhall Road" loading="lazy"></figure>
@@ -322,10 +324,19 @@ OTHER = [
 "nocta": True,
 "body": """
 <h2>Privacy</h2>
-<p>This website is run by Mr Krishna Boddu, who is the data controller for it. The website has no forms and does not ask for your personal or medical details.</p>
+<p>This website is run by Mr Krishna Boddu, who is the data controller for it. The only personal details the website collects are those you choose to send in the call-back form.</p>
 <ul>
 <li><strong>Hosting:</strong> our hosting provider, Netlify, records technical information such as IP addresses in server logs to keep the site secure. We do not use this information to identify you.</li>
 <li><strong>Contacting us:</strong> if you call or email Daniela, we use your details only to arrange and provide your care.</li>
+</ul>
+
+<h3 id="call-back">The call-back form</h3>
+<ul>
+<li><strong>What we collect:</strong> your name, phone number, whether your question is about a hip or a knee, whether you are insured or paying for yourself, and the best time to call. Please do not send medical details through the form.</li>
+<li><strong>Why:</strong> only so that %SECRETARY%, Mr Boddu's secretary, can call you back to answer your questions or arrange an appointment. We do not use it for marketing, and we never sell or share it.</li>
+<li><strong>Legal basis:</strong> your consent, which you give by ticking the box on the form. Because a hip or knee question can say something about your health, we treat it as health information and keep it to a minimum. You can withdraw your consent at any time by contacting Daniela.</li>
+<li><strong>Who handles it:</strong> the form is processed by Netlify, which hosts this website, and is sent by email to Daniela. Netlify may store data in the United States, under its data processing agreement, which includes safeguards for transfers outside the UK.</li>
+<li><strong>How long we keep it:</strong> we delete the form entry from Netlify within 30 days. If you go on to book an appointment, your details become part of your medical record and are kept in line with medical records rules.</li>
 </ul>
 <p>You have the right to ask what information we hold about you, and to have it corrected or deleted. Please contact Daniela on %SEC_PHONE% or at <a href="mailto:%SEC_EMAIL%">%SEC_EMAIL%</a>. If you are unhappy with how we handle your information, you can complain to the <a href="https://ico.org.uk/">Information Commissioner's Office</a>.</p>
 
@@ -340,5 +351,21 @@ OTHER = [
 <p>The information on this website is general and does not replace a consultation. It is written and reviewed by Mr Krishna Boddu.</p>
 """,
 "related": ["contact", "about"],
+},
+{
+"slug": "call-back-requested",
+"nav": "Call back requested",
+"group": "legal",
+"noindex": True,
+"title": "Call Back Requested | Mr Krishna Boddu",
+"description": "Thank you for your call-back request.",
+"h1": "Thank you",
+"lead": "Your call-back request has been sent. Daniela will call you back during working hours.",
+"nocta": True,
+"body": """
+<p>If you would rather speak to Daniela now, call <a href="tel:%SEC_PHONE_TEL%">%SEC_PHONE%</a>, or <a href="%BOOK_URL%">book online at Nuffield Health</a>.</p>
+<div class="callout"><p>This service is not for emergencies. If you need urgent medical help, call NHS 111, or 999 in an emergency.</p></div>
+<p><a href="/">Back to the home page</a></p>
+""",
 },
 ]

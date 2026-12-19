@@ -1,6 +1,6 @@
 /* Cookie consent for the Google tag (Analytics/Ads) and the Microsoft Advertising UET tag. Both load only after the visitor clicks Accept. */
 (function () {
-  var s = document.currentScript, ID = s.dataset.ads, AW = s.dataset.aw || (ID.indexOf("AW-") === 0 ? ID : ""), GT = s.dataset.gt || "", BOOK = s.dataset.book, CALL = s.dataset.call, UETID = s.dataset.uet || "", KEY = "mb-consent";
+  var s = document.currentScript, ID = s.dataset.ads, AW = s.dataset.aw || (ID.indexOf("AW-") === 0 ? ID : ""), GT = s.dataset.gt || "", BOOK = s.dataset.book, CALL = s.dataset.call, CALLBACK = s.dataset.callback || "", UETID = s.dataset.uet || "", KEY = "mb-consent";
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   var loaded = false;
@@ -36,6 +36,8 @@
     else if (ID === AW) gtag("event", name, p);
     return true;
   }
+  /* Used by callback.js when the call-back form is sent. Does nothing unless cookies were accepted. */
+  window.mbTrackCallback = function () { return track(CALLBACK, "callback_request"); };
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a"); if (!a) return;
     var h = a.getAttribute("href") || "";
