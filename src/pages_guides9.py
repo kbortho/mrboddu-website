@@ -80,6 +80,7 @@ GUIDES9 = [
 
 <h2>Is the kneecap replaced?</h2>
 <p>In a total knee replacement, the back of the kneecap can be resurfaced with a plastic button, or left as it is. The back of the kneecap is rarely resurfaced in my practice. My own research, using National Joint Registry data, found that at 15 years knee replacements did equally well with or without resurfacing of the kneecap, although this can depend on the implant design.</p>
+<p>For the knee I use, the National Joint Registry has followed more than 120,000 cemented Triathlon CR knee replacements done without resurfacing of the kneecap. At 20 years, about 4 in 100 had needed a revision, so about 96 in 100 were still working. For this reason, I do not resurface the kneecap routinely.</p>
 <p>[[National guidance (NICE) recommends offering kneecap resurfacing. NICE found no clinical evidence that resurfacing, not resurfacing or resurfacing only when needed gives better results, but judged routine resurfacing to be cost-effective. A large UK trial (PART) is now comparing routine and selective resurfacing. I will discuss this with you and resurface the kneecap if it is right for your knee. Please confirm you are happy to include this paragraph.]]</p>
 
 <h2>What if I have a metal allergy?</h2>
