@@ -27,7 +27,7 @@ GUIDES9 = [
 "body": """
 <h2>The short answer</h2>
 <ul>
-<li>For a <strong>total knee replacement</strong> at Nuffield Health Ipswich, I use the Triathlon knee (Stryker). The parts fixed to the bones are made of <strong>cobalt-chrome</strong> metal, with an insert made of <strong>cross-linked polyethylene</strong>, a toughened plastic.</li>
+<li>For a <strong>total knee replacement</strong> at Nuffield Health Ipswich, I routinely use the Triathlon knee (Stryker). The parts fixed to the bones are made of <strong>cobalt-chrome</strong> metal, with an insert made of <strong>cross-linked polyethylene</strong>, a toughened plastic.</li>
 <li>For most <strong>partial knee replacements</strong>, I use the Physica ZUK knee (Enovis). It replaces only the worn side of the knee, with a <strong>cobalt-chrome</strong> part, a <strong>titanium-alloy</strong> tray and a <strong>polyethylene</strong> insert.</li>
 <li>Both are fixed to the bone with <strong>bone cement</strong>, and both have a long, proven track record in the UK National Joint Registry.</li>
 <li>The back of the kneecap is <strong>rarely resurfaced</strong>.</li>
