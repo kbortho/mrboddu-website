@@ -7,9 +7,7 @@ from pages_guides7 import NJR_23
 REVIEWED10 = ("19 December 2026", "2026-12-19")
 
 DESTEIGER_15 = '<a href="https://doi.org/10.3109/17453674.2015.1065046">de Steiger RN, Muratoglu O, Lorimer M, Cuthbert AR, Graves SE. Lower prosthesis-specific 10-year revision rate with crosslinked than with non-crosslinked polyethylene in primary total knee arthroplasty. Acta Orthop 2015;86:721&ndash;7.</a>'
-DEGRAE_25 = '<a href="https://doi.org/10.1007/s11845-025-03888-6">Ni Mhiochain de Grae M, Nasehi A, Dalury DF, Masri BA, Sheridan GA. Improved performance of cementless total knee arthroplasty (TKA) across international registries: a comparative review. Ir J Med Sci 2025;194:675&ndash;81.</a>'
 MATAR_21 = '<a href="https://doi.org/10.1302/2633-1462.210.BJO-2021-0098.R1">Matar HE, Porter PJ, Porter ML. Metal allergy in primary and revision total knee arthroplasty: a scoping review and evidence-based practical approach. Bone Jt Open 2021;2:785&ndash;95.</a>'
-LUYCKX_24 = '<a href="https://doi.org/10.1002/jeo2.70053">Luyckx T et al. Effect of design and surgical parameters variations in mobile-bearing versus fixed-bearing unicompartmental knee arthroplasty: a finite element analysis. J Exp Orthop 2024 (models based on the ZUK fixed-bearing and Oxford mobile-bearing designs).</a>'
 WEMA_24 = '<a href="https://doi.org/10.1016/j.arth.2024.10.068">Mortazavi SMJ, Antoci V, Hosseini-Monfared P et al. Does metal allergy to total knee arthroplasty components exist? World Expert Meeting in Arthroplasty 2024. J Arthroplasty 2025;40(2 Suppl 1):113&ndash;4.</a>'
 
 GUIDES9 = [
@@ -96,7 +94,7 @@ GUIDES9 = [
 <h2>Talking it through</h2>
 <p>At your consultation, I will look at your X-rays and explain which implant I recommend for you, and why. You are always welcome to ask about the implants and their track record. For hips, see <a href="/which-hip-replacement-implant/">which hip replacement implant is best?</a></p>
 """,
-"sources": [NJR_23, NJR_REPORTS, NICE_157, DESTEIGER_15, DEGRAE_25, CHRASTEK_BODDU23, MATAR_21, WEMA_24, GILL_ZUK, LUYCKX_24],
+"sources": [NJR_23, NJR_REPORTS, NICE_157, DESTEIGER_15, CHRASTEK_BODDU23, MATAR_21, WEMA_24, GILL_ZUK],
 "related": ["knee-replacement", "partial-knee-replacement", "partial-vs-total-knee-replacement", "how-long-do-hip-and-knee-replacements-last"],
 },
 ]
