@@ -54,5 +54,6 @@ GOOGLE_ADS_TAG = ""  # was GTM-TJV8BBTX; not needed, the AW- config above loads 
 # Google Ads conversion labels (need an AW- ID above; the part after the "/" in send_to). GA4 events are still sent as well.
 ADS_LABEL_BOOK = "2mB8CPC_ts8dENesvuRE"   # click on "Book online"
 ADS_LABEL_CALL = ""   # click on a phone number
+ADS_LABEL_CALLBACK = ""   # call-back form sent (empty = GA4 event callback_request only, which can be imported into Google Ads)
 # Microsoft Advertising UET tag ID. Loads only after cookie Accept, like the Google tag. Empty = off.
 MS_UET_ID = "97293943"

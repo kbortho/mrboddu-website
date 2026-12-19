@@ -63,6 +63,7 @@ TOKENS = {
 }
 
 def fill(s):
+    s = s.replace("%CALLBACK_FORM%", callback_form("contact", "Or ask Daniela to call you", "h2"))
     for k, v in TOKENS.items():
         s = s.replace(f"%{k}%", v)
     # [[...]] marks a fact still to confirm: highlighted in the preview
@@ -134,7 +135,35 @@ def consent_tag():
     if not C.GOOGLE_ADS_ID:
         return ""
     a = lambda v: html.escape(v, quote=True)
-    return f'<script src="/consent.js" data-ads="{a(C.GOOGLE_ADS_ID)}" data-aw="{a(C.GOOGLE_ADS_AW_ID)}" data-gt="{a(C.GOOGLE_ADS_TAG)}" data-book="{a(C.ADS_LABEL_BOOK)}" data-call="{a(C.ADS_LABEL_CALL)}" data-uet="{a(C.MS_UET_ID)}"></script>'
+    return f'<script src="/consent.js" data-ads="{a(C.GOOGLE_ADS_ID)}" data-aw="{a(C.GOOGLE_ADS_AW_ID)}" data-gt="{a(C.GOOGLE_ADS_TAG)}" data-book="{a(C.ADS_LABEL_BOOK)}" data-call="{a(C.ADS_LABEL_CALL)}" data-callback="{a(C.ADS_LABEL_CALLBACK)}" data-uet="{a(C.MS_UET_ID)}"></script>'
+
+CALLBACK_PAGES = {"private-hip-and-knee-replacement-cost"}  # besides every treatment page and the contact page
+
+def callback_form(slug, heading="Request a call back", tag="h2"):
+    """Short call-back form, handled by Netlify Forms and emailed to Daniela. No free-text box, so no clinical details are collected."""
+    radios = lambda name, opts: "".join(
+        f'<label class="cb-opt"><input type="radio" name="{name}" value="{v}" required> {v}</label>' for v in opts)
+    return f"""<section class="callback" id="call-back" aria-labelledby="cb-h-{slug or 'home'}">
+<{tag} id="cb-h-{slug or 'home'}">{heading}</{tag}>
+<p>Leave your name and number and {C.SECRETARY}, my secretary, will call you back during working hours to answer your questions or arrange an appointment.</p>
+<form name="callback" method="POST" action="/call-back-requested/" data-netlify="true" netlify-honeypot="company" class="cb-form">
+<input type="hidden" name="form-name" value="callback">
+<input type="hidden" name="page" value="/{slug + '/' if slug else ''}">
+<p class="cb-hp" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<div class="cb-row">
+<p><label for="cb-name-{slug}">Your name</label><input id="cb-name-{slug}" name="name" type="text" autocomplete="name" required maxlength="80"></p>
+<p><label for="cb-phone-{slug}">Phone number</label><input id="cb-phone-{slug}" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" pattern="[0-9 +()-]{{10,20}}" title="A UK phone number, for example 07700 900123"></p>
+</div>
+<fieldset><legend>Which joint is it about?</legend>{radios("joint", ["Hip", "Knee", "Other or not sure"])}</fieldset>
+<fieldset><legend>How would you pay?</legend>{radios("payment", ["Insured", "Self-pay", "Not sure yet"])}</fieldset>
+<p><label for="cb-time-{slug}">Best time to call <span class="cb-optional">(optional)</span></label>
+<select id="cb-time-{slug}" name="best_time"><option value="Any time">Any time</option><option value="Morning">Morning</option><option value="Afternoon">Afternoon</option></select></p>
+<p class="cb-consent"><label><input type="checkbox" name="consent" value="yes" required><span>I agree that Mr Boddu's secretary may contact me about an appointment, and that my details are handled as described in the <a href="/privacy/#call-back">privacy notice</a>.</span></label></p>
+<p class="cb-note">Please do not send medical details here. Daniela will ask what she needs when she calls. This form is not for urgent problems: in an emergency call 999.</p>
+<p><button type="submit" class="btn">Request a call back</button></p>
+<p class="cb-status" role="status" aria-live="polite"></p>
+</form>
+</section>"""
 
 NUFF_RE = re.compile(r"Nuffield Health Ipswich(?: Hospital)?")
 def link_nuffield(main):
@@ -154,9 +183,9 @@ def link_nuffield(main):
             return "".join(parts)
     return main
 
-def page_shell(title, description, slug, main, jsonld):
+def page_shell(title, description, slug, main, jsonld, noindex=False):
     main = link_nuffield(main)
-    robots = ('<meta name="robots" content="noindex, nofollow">' if C.PREVIEW
+    robots = ('<meta name="robots" content="noindex, nofollow">' if C.PREVIEW or noindex
               else '<meta name="robots" content="max-image-preview:large">')
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     return f"""<!DOCTYPE html>
@@ -188,6 +217,7 @@ def page_shell(title, description, slug, main, jsonld):
 </main>
 {footer()}
 {consent_tag()}
+{'<script src="/callback.js" defer></script>' if 'name="callback"' in main else ""}
 </body>
 </html>
 """
@@ -240,6 +270,8 @@ def render_page(p):
     if p.get("related"):
         items = "".join(f'<li><a href="/{s}/">{BY_SLUG[s]["nav"]}</a></li>' for s in p["related"])
         parts.append(f'<nav class="related" aria-label="Related pages"><h2>Related pages</h2><ul>{items}</ul></nav>')
+    if p["group"] == "treatments" or p["slug"] in CALLBACK_PAGES:
+        parts.append(callback_form(p["slug"]))
     parts.append("</div>")
     if not p.get("nocta"):
         parts.append(cta())
@@ -259,7 +291,7 @@ def render_page(p):
         jsonld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", fill(a))}}
             for q, a in faq]})
-    return page_shell(p["title"], p["description"], p["slug"], "\n".join(parts), jsonld)
+    return page_shell(p["title"], p["description"], p["slug"], "\n".join(parts), jsonld, noindex=p.get("noindex", False))
 
 def card(p):
     return f'<a class="card" href="/{p["slug"]}/"><h3>{p["nav"]}</h3><p>{p["card"]}</p><span class="more" aria-hidden="true">Read more →</span></a>'
@@ -357,7 +389,7 @@ G = "https://*.google-analytics.com https://*.analytics.google.com https://www.g
 CSP = ("default-src 'self'; img-src 'self' data:" + (" " + G + MS if C.GOOGLE_ADS_ID else "") +
        "; style-src 'self'; script-src 'self'" + (" https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net" + MS if C.GOOGLE_ADS_ID else "") +
        ("; connect-src 'self' " + G + MS + "; frame-src https://td.doubleclick.net https://www.googletagmanager.com" if C.GOOGLE_ADS_ID else "") +
-       "; frame-ancestors 'none'; base-uri 'self'; form-action 'none'")
+       "; frame-ancestors 'none'; base-uri 'self'; form-action 'self'")
 NETLIFY = """[build]
   publish = "site"
 
@@ -462,12 +494,13 @@ def main():
         shutil.copy(os.path.join(HERE, "consent.js"), js)
     elif os.path.exists(js):
         os.remove(js)
+    shutil.copy(os.path.join(HERE, "callback.js"), os.path.join(OUT, "callback.js"))
     with open(os.path.join(OUT, "favicon.svg"), "w") as f:
         f.write(FAVICON)
     with open(os.path.join(os.path.dirname(OUT), "netlify.toml"), "w") as f:
         f.write(NETLIFY.replace("{CSP}", CSP))  # repo root: Netlify publishes the site/ folder
     lastmod = lambda p: max(d for d in (p.get("lastmod"), p.get("reviewed", (None, LASTMOD))[1]) if d)
-    urls = [(url(""), HOME_LASTMOD)] + [(url(p["slug"]), lastmod(p)) for p in ALL]
+    urls = [(url(""), HOME_LASTMOD)] + [(url(p["slug"]), lastmod(p)) for p in ALL if not p.get("noindex")]
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
     with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
