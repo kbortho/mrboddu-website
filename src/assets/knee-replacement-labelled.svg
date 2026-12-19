@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="klt kld">
+<title id="klt">Labelled diagram of a total knee replacement</title>
+<desc id="kld">Side view of a right knee with a total knee replacement. A curved cobalt-chrome part covers the end of the thigh bone. A metal tray with a short stem is fixed to the top of the shin bone. A cross-linked polyethylene insert sits on the tray, and the thigh-bone part moves on it. The kneecap, at the front, is usually the patient's own.</desc>
+<style>
+.bone{fill:#f6f1e7;stroke:#12304d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.met0{fill:none;stroke:#12304d;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
+.met1{fill:none;stroke:#8e99a6;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.ti{fill:#8e99a6;stroke:#12304d;stroke-width:2;stroke-linejoin:round}
+.pe{fill:#ffffff;stroke:#12304d;stroke-width:2}
+.tend{fill:none;stroke:#12304d;stroke-width:2.5;stroke-dasharray:6 5}
+.ld{fill:none;stroke:#0f6e6a;stroke-width:1.8}
+.dot{fill:#0f6e6a}
+.t{font:700 17px system-ui,-apple-system,Segoe UI,Arial,sans-serif;fill:#12304d}
+.s{font:15px system-ui,-apple-system,Segoe UI,Arial,sans-serif;fill:#4a5866}
+.g{font:italic 14px system-ui,-apple-system,Segoe UI,Arial,sans-serif;fill:#7a8794}
+</style>
+<!-- thigh bone -->
+<path class="bone" d="M140,20 L218,20 L220,160 C248,170 272,196 276,240 C278,288 232,310 190,302 C150,294 132,252 136,200 Z"/>
+<text class="g" x="226" y="60">Thigh bone</text><text class="g" x="226" y="78">(femur)</text>
+<!-- femoral component: J-shaped metal shell -->
+<path class="met0" d="M139,160 C134,250 152,290 190,298 C232,306 272,286 272,240 C271,222 266,206 258,194"/>
+<path class="met1" d="M139,160 C134,250 152,290 190,298 C232,306 272,286 272,240 C271,222 266,206 258,194"/>
+<!-- shin bone -->
+<path class="bone" d="M150,326 L280,326 C282,350 260,364 250,380 L246,488 L182,488 L180,380 C170,364 148,350 150,326 Z"/>
+<text class="g" x="262" y="452">Shin bone</text><text class="g" x="262" y="470">(tibia)</text>
+<!-- tray and keel -->
+<path class="ti" d="M200,330 L232,330 L226,388 L206,388 Z"/>
+<rect class="ti" x="152" y="318" width="126" height="10" rx="2"/>
+<!-- polyethylene insert -->
+<path class="pe" d="M158,318 L158,304 C180,312 200,312 214,306 C230,312 252,312 272,304 L272,318 Z"/>
+<!-- kneecap and tendons -->
+<path class="tend" d="M116,186 L134,126"/>
+<path class="tend" d="M108,262 L166,372"/>
+<ellipse class="bone" cx="110" cy="222" rx="16" ry="38"/>
+<!-- labels -->
+<circle class="dot" cx="104" cy="196" r="4"/>
+<path class="ld" d="M104,196 L60,150 L60,124"/>
+<text class="t" x="8" y="76">Kneecap</text><text class="s" x="8" y="96">Your own, rarely</text><text class="s" x="8" y="114">resurfaced</text>
+<circle class="dot" cx="271" cy="232" r="4"/>
+<path class="ld" d="M271,232 L330,190 L344,190"/>
+<text class="t" x="350" y="168">Thigh-bone part</text><text class="s" x="350" y="188">Cobalt-chrome metal,</text><text class="s" x="350" y="206">fixed with bone cement</text>
+<circle class="dot" cx="250" cy="310" r="4"/>
+<path class="ld" d="M250,310 L330,284 L344,284"/>
+<text class="t" x="350" y="262">Insert</text><text class="s" x="350" y="282">Cross-linked polyethylene</text><text class="s" x="350" y="300">(a toughened plastic)</text>
+<circle class="dot" cx="268" cy="323" r="4"/>
+<path class="ld" d="M268,323 L330,370 L344,370"/>
+<text class="t" x="350" y="348">Shin-bone tray</text><text class="s" x="350" y="368">Metal, with a short stem,</text><text class="s" x="350" y="386">fixed with bone cement</text>
+</svg>

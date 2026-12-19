@@ -177,6 +177,7 @@ GUIDES = [
 <tr><td>How long they last (implants I use)</td><td>91 in 100 last more than 15 years</td><td>96 in 100 last more than 20 years</td></tr>
 </tbody>
 </table>
+<p>See <a href="/what-are-knee-replacements-made-of/">what knee replacements are made of</a> for the materials used in each.</p>
 
 <h2>What the research shows</h2>
 <ul>
@@ -190,7 +191,7 @@ GUIDES = [
 <p>I will examine your knee and review standing X-rays, and sometimes further X-rays, to see whether a partial knee replacement is possible for you. Where both are suitable, we will weigh up the quicker recovery of a partial knee against the slightly higher chance of further surgery, in the light of your age, activity and preferences. Either operation can be done with <a href="/robotic-hip-and-knee-replacement/">Mako robotic assistance</a>, but I use it only where it is appropriate for you.</p>
 """,
 "sources": [NICE_157, TOPKAT, WILSON, LIDDLE, NJR_REPORTS, GILL_ZUK],
-"related": ["partial-knee-replacement", "knee-replacement", "knee-arthritis", "knee-replacement-recovery"],
+"related": ["partial-knee-replacement", "knee-replacement", "what-are-knee-replacements-made-of", "knee-arthritis", "knee-replacement-recovery"],
 },
 {
 "slug": "how-long-do-hip-and-knee-replacements-last",

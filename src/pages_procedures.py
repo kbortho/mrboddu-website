@@ -149,7 +149,7 @@ PROCEDURES = [
 ],
 "body": """
 <h2>What is a knee replacement?</h2>
-<p>A total knee replacement resurfaces the worn ends of the thigh bone and shin bone with metal parts, with a smooth plastic insert between them. The back of the kneecap is rarely resurfaced. My own research, using National Joint Registry data, found that at 15 years knee replacements did equally well with or without resurfacing of the kneecap, although this can depend on the implant design.</p>
+<p>A total knee replacement resurfaces the worn ends of the thigh bone and shin bone with metal parts, with a smooth plastic insert between them. The back of the kneecap is rarely resurfaced. My own research, using National Joint Registry data, found that at 15 years knee replacements did equally well with or without resurfacing of the kneecap, although this can depend on the implant design. See <a href="/what-are-knee-replacements-made-of/">what knee replacements are made of</a>.</p>
 <figure class="diagram photo"><img src="/assets/knee-replacement-implant.jpg" width="420" height="420" alt="A total knee replacement implant: a curved metal part for the thigh bone, a plastic insert and a metal tray for the shin bone." loading="lazy"><figcaption>An example of a total knee replacement: metal parts for the thigh bone and shin bone, with a plastic insert between them.</figcaption></figure>
 
 <h2>Is it right for you?</h2>
@@ -184,7 +184,7 @@ PROCEDURES = [
 <p>Exercise and physiotherapy, weight loss where appropriate, anti-inflammatory gels and painkillers, and steroid injections for short-term relief can all help. See <a href="/knee-arthritis/">knee arthritis</a>.</p>
 """ + COSTS,
 "sources": [NICE_157, NICE_226, NJR_REPORTS, BESWICK, CHRASTEK_BODDU23],
-"related": ["partial-knee-replacement", "partial-vs-total-knee-replacement", "preparing-for-hip-or-knee-replacement", "knee-replacement-recovery", "knee-replacement-exercises", "pain-after-knee-replacement", "swelling-after-knee-replacement", "kneeling-and-bending-after-knee-replacement", "both-knees-replaced-at-the-same-time", "how-long-do-hip-and-knee-replacements-last", "private-hip-and-knee-replacement-cost", "robotic-hip-and-knee-replacement", "knee-arthritis"],
+"related": ["partial-knee-replacement", "partial-vs-total-knee-replacement", "what-are-knee-replacements-made-of", "preparing-for-hip-or-knee-replacement", "knee-replacement-recovery", "knee-replacement-exercises", "pain-after-knee-replacement", "swelling-after-knee-replacement", "kneeling-and-bending-after-knee-replacement", "both-knees-replaced-at-the-same-time", "how-long-do-hip-and-knee-replacements-last", "private-hip-and-knee-replacement-cost", "robotic-hip-and-knee-replacement", "knee-arthritis"],
 },
 {
 "slug": "partial-knee-replacement",
@@ -215,7 +215,7 @@ PROCEDURES = [
 <p>See <a href="/partial-vs-total-knee-replacement/">partial or total knee replacement compared side by side</a>.</p>
 
 <h2>How long does a partial knee replacement last?</h2>
-<p>For most partial knee replacements, I use the ZUK implant, one of the best-performing partial knees in the UK National Joint Registry, with one of the longest track records. Registry figures show that 91 in 100 of these partial knee replacements last more than 15 years after surgery, and many last longer. This compares with 96 in 100 lasting more than 20 years for the total knee replacements I use. However, individual factors, such as your age and activity level, can affect this significantly.</p>
+<p>For most partial knee replacements, I use the ZUK implant, one of the best-performing partial knees in the UK National Joint Registry, with one of the longest track records. Registry figures show that 91 in 100 of these partial knee replacements last more than 15 years after surgery, and many last longer. This compares with 96 in 100 lasting more than 20 years for the total knee replacements I use. However, individual factors, such as your age and activity level, can affect this significantly. See <a href="/what-are-knee-replacements-made-of/">what knee replacements are made of</a>.</p>
 
 <h2>Robotic assistance</h2>
 <p>Where it is suitable, I can perform a partial knee replacement with <a href="/robotic-hip-and-knee-replacement/">Mako robotic assistance</a>, which helps position the implant precisely.</p>
@@ -224,7 +224,7 @@ PROCEDURES = [
 <p>Risks are similar to those of a total knee replacement, including infection, blood clots, stiffness and ongoing pain. Arthritis can also progress in the rest of the knee, which may lead to a total knee replacement in the future.</p>
 """ + COSTS,
 "sources": [NICE_157, TOPKAT, WILSON, LIDDLE, NJR_REPORTS, GILL_ZUK],
-"related": ["partial-vs-total-knee-replacement", "knee-replacement", "preparing-for-hip-or-knee-replacement", "knee-replacement-recovery", "knee-replacement-exercises", "how-long-do-hip-and-knee-replacements-last", "private-hip-and-knee-replacement-cost", "robotic-hip-and-knee-replacement", "knee-arthritis", "fees-insurance"],
+"related": ["partial-vs-total-knee-replacement", "knee-replacement", "what-are-knee-replacements-made-of", "preparing-for-hip-or-knee-replacement", "knee-replacement-recovery", "knee-replacement-exercises", "how-long-do-hip-and-knee-replacements-last", "private-hip-and-knee-replacement-cost", "robotic-hip-and-knee-replacement", "knee-arthritis", "fees-insurance"],
 },
 {
 "slug": "revision-knee-replacement",
