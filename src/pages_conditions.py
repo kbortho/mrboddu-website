@@ -39,7 +39,7 @@ CONDITIONS = [
 <p>A <a href="/hip-replacement/">hip replacement</a> is worth considering when pain and stiffness have a real effect on your daily life despite these treatments. You do not need to wait until the pain is unbearable, and there is no single X-ray appearance that decides it. We will make the decision together. See <a href="/when-to-have-a-hip-or-knee-replacement/">when is it time for a hip or knee replacement?</a></p>
 """,
 "sources": [NICE_226, NICE_157, NHS_OA, VA],
-"related": ["hip-replacement", "when-to-have-a-hip-or-knee-replacement", "hip-knee-clinic", "your-operation", "fees-insurance"],
+"related": ["hip-replacement", "when-to-have-a-hip-or-knee-replacement", "hip-knee-clinic", "your-operation", "fees-insurance", "signs-you-need-a-hip-replacement"],
 },
 {
 "slug": "knee-arthritis",
@@ -76,7 +76,7 @@ CONDITIONS = [
 <p>A <a href="/knee-replacement/">knee replacement</a> is worth considering when knee pain has a real effect on your daily life despite these treatments. Depending on the pattern of wear, the options are a partial or a total knee replacement, sometimes with <a href="/robotic-hip-and-knee-replacement/">robotic assistance</a>.</p>
 """,
 "sources": [NICE_226, NICE_157, BMJ_RR, NHS_OA],
-"related": ["knee-replacement", "partial-knee-replacement", "partial-vs-total-knee-replacement", "when-to-have-a-hip-or-knee-replacement", "hip-knee-clinic"],
+"related": ["knee-replacement", "partial-knee-replacement", "partial-vs-total-knee-replacement", "when-to-have-a-hip-or-knee-replacement", "hip-knee-clinic", "knee-arthritis-treatment-without-surgery"],
 },
 {
 "slug": "meniscal-tear",
@@ -114,7 +114,7 @@ CONDITIONS = [
 
 """,
 "sources": [NICE_226, BMJ_RR, FIDELITY],
-"related": ["knee-arthritis-or-meniscal-tear", "knee-arthroscopy-meniscal-surgery", "knee-arthritis", "hip-knee-clinic", "fees-insurance"],
+"related": ["knee-arthritis-or-meniscal-tear", "knee-arthroscopy-meniscal-surgery", "knee-arthritis", "hip-knee-clinic", "fees-insurance", "can-a-torn-meniscus-heal-without-surgery"],
 },
 {
 "slug": "problem-joint-replacement",

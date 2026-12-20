@@ -148,13 +148,20 @@ GUIDES2 = [
 "nav": "Steroid injections for arthritis",
 "group": "guides",
 "card": "How well they work, how long they last, the risks and the cost.",
-"title": "Steroid Injections for Hip and Knee Arthritis | Mr Krishna Boddu, Ipswich",
+"title": "Steroid Injection in the Knee or Hip for Arthritis: How Long It Lasts and Risks | Mr Krishna Boddu",
 "description": "Do steroid injections work for knee and hip arthritis? How long they last, risks, how often you can have them, timing before surgery and cost at Nuffield Health Ipswich.",
-"h1": "Steroid injections for hip and knee arthritis",
+"h1": "Steroid injections for knee and hip arthritis: do they work?",
 "lead": "A steroid injection into the joint can ease arthritis pain for a while, and can help you exercise and get on with life. It does not cure arthritis or slow it down, so it works best alongside exercise and other treatments.",
 "about": ("MedicalProcedure", "Intra-articular corticosteroid injection"),
 "reviewed": REVIEWED2,
 "body": """
+<h2>The short answer</h2>
+<ul>
+<li>A steroid (cortisone) injection into an arthritic knee or hip often eases pain within a few days.</li>
+<li>Relief usually lasts <strong>a few weeks to a few months</strong>. Some people get little benefit.</li>
+<li>Injections are usually spaced <strong>at least 3 months apart</strong>, and are best avoided in the <strong>3 months before a joint replacement</strong> in that joint.</li>
+</ul>
+
 <h2>How well do they work?</h2>
 <p>National guidance (NICE) recommends considering a steroid injection for short-term relief when other treatments have not helped enough, to support exercise. Many people find that pain improves within a few days. Relief usually lasts a few weeks to a few months, and varies from person to person. Some people get little benefit.</p>
 
