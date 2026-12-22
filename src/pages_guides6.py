@@ -24,9 +24,9 @@ GUIDES6 = [
 "nav": "Driving after a joint replacement",
 "group": "guides",
 "card": "When you can drive again after a hip or knee replacement, and how to know you are ready.",
-"title": "Driving After a Hip or Knee Replacement | Mr Krishna Boddu, Ipswich",
+"title": "How Soon Can You Drive After a Hip or Knee Replacement? | Mr Krishna Boddu",
 "description": "When can I drive after a hip or knee replacement? Usually after about 6 weeks, once you can make an emergency stop. Right or left leg, automatic cars, insurance and painkillers. Mr Krishna Boddu, Ipswich, Suffolk.",
-"h1": "Driving after a hip or knee replacement",
+"h1": "How soon can you drive after a hip or knee replacement?",
 "lead": "Most people can drive again about 6 weeks after a hip or knee replacement. The real test is not the date, but whether you can control the car safely, including making an emergency stop.",
 "about": ("MedicalProcedure", "Joint replacement recovery"),
 "reviewed": REVIEWED7,
@@ -74,9 +74,9 @@ GUIDES6 = [
 "nav": "Work and flying after a joint replacement",
 "group": "guides",
 "card": "When most people go back to work, and when it is safe to fly, after a hip or knee replacement.",
-"title": "Returning to Work and Flying After a Hip or Knee Replacement | Mr Krishna Boddu",
-"description": "When can I go back to work or fly after a hip or knee replacement? Desk work from 4 to 6 weeks, heavier work about 3 months, and advice on flights and blood clots. Mr Krishna Boddu, Ipswich.",
-"h1": "Returning to work and flying after a joint replacement",
+"title": "How Long After a Hip or Knee Replacement Can You Fly or Go Back to Work? | Mr Krishna Boddu",
+"description": "How long after a hip or knee replacement can you fly or go back to work? Short flights after about 6 weeks, long-haul about 3 months; desk work from 4 to 6 weeks. Blood clots, travel insurance and airport security. Mr Krishna Boddu, Ipswich.",
+"h1": "How long after a joint replacement can you fly or go back to work?",
 "lead": "Most people who were working before their operation go back to work. When depends on the type of job you do and how your recovery goes. This page also explains when it is sensible to fly.",
 "about": ("MedicalProcedure", "Joint replacement recovery"),
 "reviewed": REVIEWED7,
@@ -112,6 +112,14 @@ GUIDES6 = [
 <li>Drink plenty of water and limit alcohol.</li>
 <li>Ask for an aisle seat, and consider booking extra legroom.</li>
 <li>Check that your travel insurance covers you after recent surgery.</li>
+</ul>
+
+<h2>Travel insurance after a hip or knee replacement</h2>
+<ul>
+<li><strong>Tell your insurer about your operation.</strong> Most policies ask about recent surgery and treatment, and not declaring it can make a policy invalid.</li>
+<li>Some insurers will not cover problems related to the new joint for a period after surgery, or until you have been discharged from follow-up. Others charge a higher premium. It is worth comparing policies, including specialist insurers for people with medical conditions.</li>
+<li>Check that the policy covers the dates you will be away, and how soon after surgery cover starts.</li>
+<li>If your insurer asks for a letter confirming that you are fit to travel, I can provide one after your follow-up appointment.</li>
 </ul>
 
 <h2>Airport scanners</h2>
@@ -385,6 +393,6 @@ GUIDES6 = [
 <p>Most people improve within a few months. If pain continues despite a good exercise programme, I may arrange an ultrasound or MRI scan to look at the tendons. Rarely, a tendon is torn and may need surgery to repair it.</p>
 """,
 "sources": [LEAP, NICE_226],
-"related": ["hip-arthritis", "hip-pain-or-back-pain", "steroid-injections-for-hip-and-knee-arthritis", "hip-knee-clinic"],
+"related": ["hip-arthritis", "hip-pain-or-back-pain", "steroid-injections-for-hip-and-knee-arthritis", "hip-knee-clinic", "hip-pain-at-night"],
 },
 ]
