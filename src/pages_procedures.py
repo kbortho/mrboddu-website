@@ -221,7 +221,7 @@ PROCEDURES = [
 <p>Where it is suitable, I can perform a partial knee replacement with <a href="/robotic-hip-and-knee-replacement/">Mako robotic assistance</a>, which helps position the implant precisely.</p>
 
 <h2>Risks</h2>
-<p>Risks are similar to those of a total knee replacement, including infection, blood clots, stiffness and ongoing pain. Arthritis can also progress in the rest of the knee, which may lead to a total knee replacement in the future.</p>
+<p>Risks are similar to those of a total knee replacement, including infection, blood clots, stiffness and ongoing pain. Arthritis can also progress in the rest of the knee, which may lead to a total knee replacement in the future. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a> for how often each happens.</p>
 """ + COSTS,
 "sources": [NICE_157, TOPKAT, WILSON, LIDDLE, NJR_REPORTS, GILL_ZUK],
 "related": ["partial-vs-total-knee-replacement", "knee-replacement", "what-are-knee-replacements-made-of", "preparing-for-hip-or-knee-replacement", "knee-replacement-recovery", "knee-replacement-exercises", "how-long-do-hip-and-knee-replacements-last", "private-hip-and-knee-replacement-cost", "robotic-hip-and-knee-replacement", "knee-arthritis", "fees-insurance"],
