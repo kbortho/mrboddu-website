@@ -85,7 +85,7 @@ GUIDES = [
 </ul>
 """ + WARNING_SIGNS,
 "sources": [NICE_157, NHS_KNEE_REC],
-"related": ["knee-replacement-exercises", "pain-after-knee-replacement", "swelling-after-knee-replacement", "sleeping-after-hip-or-knee-replacement", "clicking-or-numbness-after-knee-replacement"],
+"related": ["knee-replacement-exercises", "pain-after-knee-replacement", "swelling-after-knee-replacement", "sleeping-after-hip-or-knee-replacement", "clicking-or-numbness-after-knee-replacement", "joint-replacement-recovery-in-your-70s-and-80s"],
 },
 {
 "slug": "hip-replacement-recovery",
@@ -145,7 +145,7 @@ GUIDES = [
 </ul>
 """ + WARNING_SIGNS,
 "sources": [NICE_157, KORFITSEN, NHS_HIP_REC],
-"related": ["hip-replacement", "sleeping-after-hip-or-knee-replacement", "blood-clots-after-joint-replacement", "life-after-a-joint-replacement", "your-operation"],
+"related": ["hip-replacement", "sleeping-after-hip-or-knee-replacement", "blood-clots-after-joint-replacement", "life-after-a-joint-replacement", "your-operation", "joint-replacement-recovery-in-your-70s-and-80s"],
 },
 {
 "slug": "partial-vs-total-knee-replacement",

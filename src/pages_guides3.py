@@ -56,7 +56,7 @@ GUIDES3 = [
 <p>At your consultation, I will ask how your symptoms started, examine your knee and look at the right scans, so that we can agree the treatment most likely to help. See <a href="/meniscal-tear/">meniscal tear</a> and <a href="/knee-arthritis/">knee arthritis</a>.</p>
 """,
 "sources": [NICE_226, BMJ_RR, FIDELITY, ENGLUND],
-"related": ["meniscal-tear", "knee-arthritis", "knee-arthroscopy-meniscal-surgery", "hip-knee-clinic"],
+"related": ["meniscal-tear", "knee-arthritis", "knee-arthroscopy-meniscal-surgery", "hip-knee-clinic", "pain-on-the-inside-of-the-knee"],
 },
 {
 "slug": "joint-replacement-if-overweight",
@@ -100,13 +100,26 @@ GUIDES3 = [
 "nav": "Pain relief after knee replacement",
 "group": "guides",
 "card": "How painful it is, which painkillers help, how to cut them down, and when to seek advice.",
-"title": "Pain Relief After Knee Replacement: What Helps and How Long It Lasts | Mr Krishna Boddu",
-"description": "Pain relief after a knee replacement: what to expect, how painkillers work best, ice and elevation, cutting down safely, and when to seek advice. Consultant knee surgeon Mr Krishna Boddu, Ipswich.",
-"h1": "Pain relief after a knee replacement",
+"title": "Pain After Knee Replacement: How Long It Lasts and the Best Pain Relief | Mr Krishna Boddu",
+"description": "How long does pain last after a knee replacement, and what is the best pain relief? Week by week: what to expect, how painkillers work best, ice and elevation, cutting down safely, and when to seek advice. Consultant knee surgeon Mr Krishna Boddu, Ipswich.",
+"h1": "Pain after a knee replacement: how long it lasts and what helps",
 "lead": "A knee replacement is a big operation, and some pain afterwards is expected. Good pain relief matters, because it lets you walk, sleep and do your exercises, and those are what make the new knee work well. This guide explains what to expect and what helps.",
 "about": ("MedicalProcedure", "Total knee replacement"),
 "reviewed": REVIEWED5,
 "body": """
+<h2>The short answer</h2>
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Time after surgery</th><th scope="col">What most people find</th></tr></thead>
+<tbody>
+<tr><th scope="row">Day 1 to 3</th><td>Pain is controlled by the anaesthetic, the local anaesthetic injected around the knee and regular painkillers.</td></tr>
+<tr><th scope="row">Weeks 1 to 2</th><td>Usually the most painful time, especially after exercises and at night. Regular painkillers, ice and raising the leg help.</td></tr>
+<tr><th scope="row">Weeks 2 to 6</th><td>Pain eases steadily. Most people cut down and stop the stronger painkillers during this time.</td></tr>
+<tr><th scope="row">6 weeks to 3 months</th><td>Mainly aching and stiffness after activity and at night. Paracetamol is often enough.</td></tr>
+<tr><th scope="row">3 to 12 months</th><td>Continued improvement. Some warmth, swelling and aching can last for several months.</td></tr>
+</tbody>
+</table></div>
+<p>This is a general guide. Pain is very variable from person to person.</p>
+
 <h2>How much pain to expect</h2>
 <ul>
 <li>Pain is usually worst in the first 1 to 2 weeks.</li>

@@ -41,9 +41,9 @@ PROCEDURES = [
 "nav": "Hip replacement",
 "group": "treatments",
 "card": "Replacing a hip worn by arthritis, to relieve pain and stiffness.",
-"title": "Hip Replacement in Ipswich, Suffolk | Private Hip Surgery | Mr Krishna Boddu",
-"description": "Private hip replacement surgery in Suffolk at Nuffield Health Ipswich with Mr Krishna Boddu, consultant hip and knee surgeon. What to expect, recovery, risks and costs.",
-"h1": "Hip replacement in Ipswich, Suffolk",
+"title": "Hip Specialist & Hip Replacement in Ipswich, Suffolk | Mr Krishna Boddu",
+"description": "Hip specialist and private hip replacement surgeon in Suffolk at Nuffield Health Ipswich: Mr Krishna Boddu, consultant hip and knee surgeon. What to expect, recovery, risks and costs.",
+"h1": "Hip specialist and hip replacement in Ipswich, Suffolk",
 "lead": "A hip replacement can relieve the pain and stiffness of hip arthritis when other treatments are no longer enough. I perform hip replacements at Nuffield Health Ipswich Hospital for patients from across Suffolk and north Essex.",
 "about": ("MedicalProcedure", "Total hip replacement"),
 "glance": [
@@ -81,7 +81,7 @@ PROCEDURES = [
 <p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 96 in 100 of these hip replacements last more than 20 years with an uncemented cup and a cemented stem (a &ldquo;hybrid&rdquo; hip), and 96 in 100 last more than 15 years when both parts are uncemented. However, individual factors, such as your age and activity level, can affect this significantly. I prefer implants with a long, proven track record because my own research, using National Joint Registry data, found that good results in the first 3 to 5 years are a poor guide to how an implant will perform at 15 years.</p>
 
 <h2>Risks</h2>
-<p>Hip replacement is a common and generally successful operation, but every operation carries risks. They include infection (about 1 in 100), blood clots in the leg or lungs, dislocation of the new joint, a difference in leg length, a fracture around the implant, nerve or blood vessel injury, and wear or loosening that may need further surgery in the future. I will explain how these apply to you and the steps we take to reduce them.</p>
+<p>Hip replacement is a common and generally successful operation, but every operation carries risks. They include infection (about 1 in 100), blood clots in the leg or lungs, dislocation of the new joint, a difference in leg length, a fracture around the implant, nerve or blood vessel injury, and wear or loosening that may need further surgery in the future. I will explain how these apply to you and the steps we take to reduce them. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a> for how often each happens.</p>
 
 <h2>Alternatives to surgery</h2>
 <p>Alternatives include exercise and physiotherapy, losing weight where appropriate, painkillers, a walking stick and, for some people, a steroid injection for short-term relief. These are worth trying first and may be enough. See <a href="/hip-arthritis/">hip arthritis</a>.</p>
@@ -135,9 +135,9 @@ PROCEDURES = [
 "nav": "Knee replacement",
 "group": "treatments",
 "card": "Total knee replacement for knee arthritis, including robotic-assisted surgery where suitable.",
-"title": "Knee Replacement in Ipswich, Suffolk | Private Knee Surgery | Mr Krishna Boddu",
-"description": "Private knee replacement and knee surgery in Suffolk at Nuffield Health Ipswich with Mr Krishna Boddu. Total, partial and robotic-assisted options, recovery, risks and costs explained.",
-"h1": "Knee replacement in Ipswich, Suffolk",
+"title": "Knee Specialist & Knee Replacement in Ipswich, Suffolk | Mr Krishna Boddu",
+"description": "Knee specialist and private knee replacement surgeon in Suffolk at Nuffield Health Ipswich: Mr Krishna Boddu. Total, partial and robotic-assisted options, recovery, risks and costs explained.",
+"h1": "Knee specialist and knee replacement in Ipswich, Suffolk",
 "lead": "A knee replacement can relieve the pain of knee arthritis and help you walk further and sleep better. I perform total, partial and robotic-assisted knee replacements at Nuffield Health Ipswich Hospital for patients from across Suffolk.",
 "about": ("MedicalProcedure", "Total knee replacement"),
 "glance": [
@@ -178,7 +178,7 @@ PROCEDURES = [
 <p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 96 in 100 of these knee replacements last more than 20 years after surgery. However, individual factors, such as your age and activity level, can affect this significantly.</p>
 
 <h2>Risks</h2>
-<p>Risks include infection (about 1 in 100), blood clots, stiffness (occasionally needing a manipulation under anaesthetic), ongoing pain, wound problems, nerve or blood vessel injury, a fracture around the implant, and wear or loosening that may need further surgery in the future.</p>
+<p>Risks include infection (about 1 in 100), blood clots, stiffness (occasionally needing a manipulation under anaesthetic), ongoing pain, wound problems, nerve or blood vessel injury, a fracture around the implant, and wear or loosening that may need further surgery in the future. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a> for how often each happens.</p>
 
 <h2>Alternatives to surgery</h2>
 <p>Exercise and physiotherapy, weight loss where appropriate, anti-inflammatory gels and painkillers, and steroid injections for short-term relief can all help. See <a href="/knee-arthritis/">knee arthritis</a>.</p>
@@ -221,7 +221,7 @@ PROCEDURES = [
 <p>Where it is suitable, I can perform a partial knee replacement with <a href="/robotic-hip-and-knee-replacement/">Mako robotic assistance</a>, which helps position the implant precisely.</p>
 
 <h2>Risks</h2>
-<p>Risks are similar to those of a total knee replacement, including infection, blood clots, stiffness and ongoing pain. Arthritis can also progress in the rest of the knee, which may lead to a total knee replacement in the future.</p>
+<p>Risks are similar to those of a total knee replacement, including infection, blood clots, stiffness and ongoing pain. Arthritis can also progress in the rest of the knee, which may lead to a total knee replacement in the future. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a> for how often each happens.</p>
 """ + COSTS,
 "sources": [NICE_157, TOPKAT, WILSON, LIDDLE, NJR_REPORTS, GILL_ZUK],
 "related": ["partial-vs-total-knee-replacement", "knee-replacement", "what-are-knee-replacements-made-of", "preparing-for-hip-or-knee-replacement", "knee-replacement-recovery", "knee-replacement-exercises", "how-long-do-hip-and-knee-replacements-last", "private-hip-and-knee-replacement-cost", "robotic-hip-and-knee-replacement", "knee-arthritis", "fees-insurance"],
