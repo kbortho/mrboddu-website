@@ -111,13 +111,14 @@ GUIDES3 = [
 <div class="table-scroll"><table>
 <thead><tr><th scope="col">Time after surgery</th><th scope="col">What most people find</th></tr></thead>
 <tbody>
-<tr><th scope="row">Day 1 to 3</th><td>Pain is well controlled by the anaesthetic, the local anaesthetic injected around the knee and regular painkillers.</td></tr>
+<tr><th scope="row">Day 1 to 3</th><td>Pain is controlled by the anaesthetic, the local anaesthetic injected around the knee and regular painkillers.</td></tr>
 <tr><th scope="row">Weeks 1 to 2</th><td>Usually the most painful time, especially after exercises and at night. Regular painkillers, ice and raising the leg help.</td></tr>
 <tr><th scope="row">Weeks 2 to 6</th><td>Pain eases steadily. Most people cut down and stop the stronger painkillers during this time.</td></tr>
 <tr><th scope="row">6 weeks to 3 months</th><td>Mainly aching and stiffness after activity and at night. Paracetamol is often enough.</td></tr>
 <tr><th scope="row">3 to 12 months</th><td>Continued improvement. Some warmth, swelling and aching can last for several months.</td></tr>
 </tbody>
 </table></div>
+<p>This is a general guide. Pain is very variable from person to person.</p>
 
 <h2>How much pain to expect</h2>
 <ul>
