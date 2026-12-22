@@ -81,7 +81,7 @@ PROCEDURES = [
 <p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 96 in 100 of these hip replacements last more than 20 years with an uncemented cup and a cemented stem (a &ldquo;hybrid&rdquo; hip), and 96 in 100 last more than 15 years when both parts are uncemented. However, individual factors, such as your age and activity level, can affect this significantly. I prefer implants with a long, proven track record because my own research, using National Joint Registry data, found that good results in the first 3 to 5 years are a poor guide to how an implant will perform at 15 years.</p>
 
 <h2>Risks</h2>
-<p>Hip replacement is a common and generally successful operation, but every operation carries risks. They include infection (about 1 in 100), blood clots in the leg or lungs, dislocation of the new joint, a difference in leg length, a fracture around the implant, nerve or blood vessel injury, and wear or loosening that may need further surgery in the future. I will explain how these apply to you and the steps we take to reduce them.</p>
+<p>Hip replacement is a common and generally successful operation, but every operation carries risks. They include infection (about 1 in 100), blood clots in the leg or lungs, dislocation of the new joint, a difference in leg length, a fracture around the implant, nerve or blood vessel injury, and wear or loosening that may need further surgery in the future. I will explain how these apply to you and the steps we take to reduce them. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a> for how often each happens.</p>
 
 <h2>Alternatives to surgery</h2>
 <p>Alternatives include exercise and physiotherapy, losing weight where appropriate, painkillers, a walking stick and, for some people, a steroid injection for short-term relief. These are worth trying first and may be enough. See <a href="/hip-arthritis/">hip arthritis</a>.</p>
@@ -178,7 +178,7 @@ PROCEDURES = [
 <p>I use one of the best-performing implant combinations in the UK National Joint Registry, with one of the longest track records. Registry figures show that 96 in 100 of these knee replacements last more than 20 years after surgery. However, individual factors, such as your age and activity level, can affect this significantly.</p>
 
 <h2>Risks</h2>
-<p>Risks include infection (about 1 in 100), blood clots, stiffness (occasionally needing a manipulation under anaesthetic), ongoing pain, wound problems, nerve or blood vessel injury, a fracture around the implant, and wear or loosening that may need further surgery in the future.</p>
+<p>Risks include infection (about 1 in 100), blood clots, stiffness (occasionally needing a manipulation under anaesthetic), ongoing pain, wound problems, nerve or blood vessel injury, a fracture around the implant, and wear or loosening that may need further surgery in the future. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a> for how often each happens.</p>
 
 <h2>Alternatives to surgery</h2>
 <p>Exercise and physiotherapy, weight loss where appropriate, anti-inflammatory gels and painkillers, and steroid injections for short-term relief can all help. See <a href="/knee-arthritis/">knee arthritis</a>.</p>
