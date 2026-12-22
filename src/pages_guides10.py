@@ -67,7 +67,7 @@ GUIDES10 = [
 <li>It wakes you most nights, or you are limping.</li>
 <li>You are not sure whether the pain is coming from the hip or the back.</li>
 </ul>
-<p>An examination and an X-ray usually show the cause. [[At my clinic at Nuffield Health Ipswich, an X-ray can usually be arranged at the same visit.]]</p>
+<p>An examination and an X-ray usually show the cause. At my clinic at Nuffield Health Ipswich, an X-ray can usually be arranged at the same visit.</p>
 <div class="callout warn"><p><strong>Get urgent medical advice</strong> if hip pain comes with a fever or feeling very unwell, follows a fall and you cannot put weight on the leg, or comes with new numbness around your bottom or problems passing urine. In an emergency, call 999.</p></div>
 """,
 "sources": [LEAP, NICE_226, NHS_HIP_PAIN],
@@ -262,7 +262,7 @@ GUIDES10 = [
 <h2>The short answer</h2>
 <ul>
 <li>Most people in their 70s and 80s <strong>do very well</strong> after a hip or knee replacement, with less pain and better walking.</li>
-<li>Recovery usually takes <strong>a few weeks longer</strong> than in younger people. Expect to use a walking aid for about [[4 to 8 weeks]], and to feel largely recovered by about 3 months (hip) or 3 to 6 months (knee).</li>
+<li>Recovery usually takes <strong>a few weeks longer</strong> than in younger people. Expect to use a walking aid for about 4 to 8 weeks, and to feel largely recovered by about 3 months (hip) or 3 to 6 months (knee).</li>
 <li>Your <strong>general health matters more than your age</strong>. Heart and lung conditions, diabetes and memory problems affect the risks more than the number of years.</li>
 </ul>
 
@@ -274,7 +274,7 @@ GUIDES10 = [
 <div class="table-scroll"><table>
 <thead><tr><th scope="col">Stage</th><th scope="col">What to expect</th></tr></thead>
 <tbody>
-<tr><th scope="row">In hospital</th><td>Up and walking with a frame on the day of surgery or the next morning. Most people go home after [[1 to 3 nights]].</td></tr>
+<tr><th scope="row">In hospital</th><td>Up and walking with a frame on the day of surgery or the next morning. Most people go home after 1 to 3 nights.</td></tr>
 <tr><th scope="row">Weeks 1 to 2</th><td>Walking around the house with a frame or crutches, doing your exercises several times a day. Tiredness is normal.</td></tr>
 <tr><th scope="row">Weeks 2 to 6</th><td>Walking further, often moving to one crutch or a stick. Help with shopping, cleaning and heavier jobs is useful.</td></tr>
 <tr><th scope="row">Weeks 6 to 12</th><td>Most people walk without an aid, or with a stick outdoors. Driving is usually possible from about 6 weeks.</td></tr>
