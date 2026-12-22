@@ -3,6 +3,7 @@
 
 REVIEWED8 = ("12 November 2026", "2026-11-12")
 REVIEWED_DEC18 = ("18 December 2026", "2026-12-18")
+REVIEWED_DEC22 = ("22 December 2026", "2026-12-22")
 
 DESTEIGER_18 = '<a href="https://doi.org/10.2106/JBJS.17.01221">de Steiger R, Lorimer M, Graves SE. Cross-linked polyethylene for total hip arthroplasty markedly reduces revision surgery at 16 years. J Bone Joint Surg Am 2018;100:1281&ndash;8.</a>'
 AOANJRR_26H = '<a href="https://registry.aoa.org.au/annual-reports-2026">Australian Orthopaedic Association National Joint Replacement Registry. Hip, Knee and Shoulder Arthroplasty Annual Report 2026: Executive summary: lifetime risk of revision by fixation. Adelaide: AOA, 2026.</a>'
@@ -11,6 +12,8 @@ NJR_23 = '<a href="https://reports.njrcentre.org.uk/">National Joint Registry. 2
 NJR_22 = '<a href="https://www.ncbi.nlm.nih.gov/books/NBK618761/">National Joint Registry. 22nd Annual Report 2025: outcomes after joint replacement 2003 to 2024 (primary hip replacement by bearing surface and fixation).</a>'
 NJR_REPORTS7 = '<a href="https://reports.njrcentre.org.uk/">National Joint Registry for England, Wales, Northern Ireland, the Isle of Man and Guernsey: annual reports.</a>'
 from pages_procedures import BODDU_HIP23
+RUANGSOMBOON_24 = '<a href="https://doi.org/10.1007/s11701-024-01949-z">Ruangsomboon P et al. Clinical, functional, and radiological outcomes of robotic assisted versus conventional total hip arthroplasty: a systematic review and meta-analysis of randomized controlled trials. J Robot Surg 2024;18:255.</a>'
+NJR_ROBOTIC_HIP = '<a href="https://doi.org/10.1136/bmj-2026-100709">Mohammad HR, Judge A, Griffin XL, Murray DW. Early national comparison of robotic versus conventional hip replacements for arthritis using National Joint Registry data: target trial emulation study. BMJ 2026;394:e100709.</a>'
 DESAI_13 = '<a href="https://doi.org/10.1007/s12178-013-9180-0">Desai AS, Dramis A, Board TN. Leg length discrepancy after total hip arthroplasty: a review of literature. Curr Rev Musculoskelet Med 2013;6:336&ndash;41.</a>'
 BAHL_18 = '<a href="https://pubmed.ncbi.nlm.nih.gov/29474993/">Bahl JS et al. Biomechanical changes and recovery of gait function after total hip arthroplasty for osteoarthritis: a systematic review and meta-analysis. Osteoarthritis Cartilage 2018;26:847&ndash;63.</a>'
 RAMEZANI_22 = '<a href="https://doi.org/10.1186/s13018-022-03281-4">Ramezani A et al. Simultaneous versus staged bilateral total hip arthroplasty: a systematic review and meta-analysis. J Orthop Surg Res 2022;17.</a>'
@@ -124,7 +127,7 @@ GUIDES7 = [
 "h1": "Leg length and limp after a hip replacement",
 "lead": "In the first few weeks after a hip replacement, many people feel that the operated leg is longer, or notice a limp. Both are common, and in most people they settle as the muscles recover. A true, lasting difference in leg length that causes problems is much less common.",
 "about": ("MedicalProcedure", "Total hip replacement recovery"),
-"reviewed": REVIEWED8,
+"reviewed": REVIEWED_DEC22,
 "body": """
 <h2>The short answer</h2>
 <ul>
@@ -142,6 +145,14 @@ GUIDES7 = [
 
 <h2>How I plan for equal leg lengths</h2>
 <p>Leg length is one of the things I plan most carefully. Before surgery, I measure your X-rays to plan the size and position of the implants. During the operation, I check the leg length and the stability of the new hip before I finish. My aim is to make the leg lengths as equal as possible while keeping the hip stable.</p>
+
+<h2>Does robotic surgery help with leg length?</h2>
+<p>In robotic-assisted hip replacement, such as Mako, a CT scan is used to plan the size and position of the implants, and the robotic arm helps me follow that plan during the operation. The robot does not operate on its own.</p>
+<ul>
+<li>A review of 8 randomised trials, with about 1,000 patients, found that leg lengths were on average about 4 mm closer to equal after robotic hip replacement. This is a small difference, and the same review found no difference in how well patients did or in complications.</li>
+<li>A study of more than 650,000 hip replacements in the UK National Joint Registry found that further surgery for a leg length difference was rare, and no less common after robotic surgery. Overall revision rates were the same with or without the robot.</li>
+</ul>
+<p>So for most people, a standard hip replacement with careful planning gives good leg lengths. I use Mako robotic assistance only where it is appropriate, for example in some more complex hips where positioning the implants accurately is harder. A large UK trial of robotic hip replacement (RACER-Hip) is under way. See <a href="/robotic-hip-and-knee-replacement/">robotic hip and knee replacement</a>.</p>
 
 <h2>Why you may limp at first</h2>
 <p>The main cause of a limp after a hip replacement is weakness of the <strong>abductor muscles</strong> on the outer side of the hip, which hold the pelvis level when you walk. These muscles are often weak before surgery because of the arthritis, and they need time and exercise to recover after the operation.</p>
@@ -163,8 +174,8 @@ GUIDES7 = [
 <h2>When to get in touch</h2>
 <p>Please contact us if your limp is getting worse rather than better, if you have new pain in the hip or groin, or if you feel the hip is unstable. Persistent pain on the outer side of the hip can have other causes. See <a href="/pain-on-the-outside-of-the-hip/">pain on the outside of the hip</a>.</p>
 """,
-"sources": [DESAI_13, BAHL_18, NICE_157B],
-"related": ["hip-replacement-recovery", "hip-replacement-exercises", "pain-on-the-outside-of-the-hip", "anterior-or-posterior-approach-hip-replacement"],
+"sources": [DESAI_13, BAHL_18, RUANGSOMBOON_24, NJR_ROBOTIC_HIP, NICE_157B],
+"related": ["hip-replacement-recovery", "hip-replacement-exercises", "pain-on-the-outside-of-the-hip", "anterior-or-posterior-approach-hip-replacement", "robotic-hip-and-knee-replacement"],
 },
 {
 "slug": "both-hips-need-replacing",
