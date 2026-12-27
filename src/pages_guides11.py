@@ -166,7 +166,7 @@ GUIDES11 = [
 <p>Most people stay 1 to 2 nights and walk with help on the day of surgery. Expect to use a walking aid for about 4 to 8 weeks. Most of my patients do not need strict hip precautions. Most people can drive again after about 6 weeks. See <a href="/hip-replacement-recovery/">hip replacement recovery</a>.</p>
 
 <h2>9. What follow-up will I have, and who do I call if I am worried?</h2>
-<p>At about 2 weeks, a nurse at the hospital checks your wound. I see you again [[at about 6 weeks]] to check your progress. If you are worried at any time, call my secretary, %SECRETARY%, on <a href="tel:%SEC_PHONE_TEL%">%SEC_PHONE%</a>, or the hospital ward out of hours.</p>
+<p>At about 2 weeks, a nurse at the hospital checks your wound. I see you again at about 6 weeks to check your progress. If you are worried at any time, call my secretary, %SECRETARY%, on <a href="tel:%SEC_PHONE_TEL%">%SEC_PHONE%</a>, or the hospital ward out of hours.</p>
 
 <h2>10. What will it cost, and what is included?</h2>
 <p>If you are insured, check with your insurer that they will cover the operation. If you are paying for yourself, Nuffield Health Ipswich gives you a fixed, all-inclusive price before you decide. See <a href="/private-hip-and-knee-replacement-cost/">how much does a private hip replacement cost?</a></p>
@@ -221,7 +221,7 @@ GUIDES11 = [
 <p>Most people have a spinal anaesthetic. During the operation I usually inject local anaesthetic around the knee, which helps for the first day. After that, you take regular painkillers, cutting down over the following weeks. See <a href="/pain-after-knee-replacement/">pain after a knee replacement</a>.</p>
 
 <h2>9. How long will I be in hospital, and what will recovery be like?</h2>
-<p>Most people stay 1 to 2 nights after a total knee replacement and walk with help on the day of surgery. Expect to use a walking aid for about 4 to 8 weeks, and we aim for the knee to bend to at least 90 degrees by about 6 weeks. Most people can drive again after about 6 weeks. At about 2 weeks, a nurse at the hospital checks your wound and removes the clips. I see you again [[at about 6 weeks]]. See <a href="/knee-replacement-recovery/">knee replacement recovery</a>.</p>
+<p>Most people stay 1 to 2 nights after a total knee replacement and walk with help on the day of surgery. Expect to use a walking aid for about 4 to 8 weeks, and we aim for the knee to bend to at least 90 degrees by about 6 weeks. Most people can drive again after about 6 weeks. At about 2 weeks, a nurse at the hospital checks your wound and removes the clips. I see you again at about 6 weeks. See <a href="/knee-replacement-recovery/">knee replacement recovery</a>.</p>
 
 <h2>10. What will it cost, and what is included?</h2>
 <p>If you are insured, check with your insurer that they will cover the operation. If you are paying for yourself, Nuffield Health Ipswich gives you a fixed, all-inclusive price before you decide. See <a href="/private-hip-and-knee-replacement-cost/">how much does a private knee replacement cost?</a></p>
@@ -256,7 +256,7 @@ REFERRAL_PAGES = [
 <h3>Hip or knee osteoarthritis</h3>
 <ul>
 <li>Refer for a joint replacement assessment when symptoms have a substantial effect on quality of life and non-surgical treatment (exercise, weight loss, analgesia) has not helped enough, or is clearly not going to.</li>
-<li>Following NICE guidance, please do not hold back a referral because of age, sex, smoking, weight or other conditions, or wait for a scoring tool. These affect the balance of benefits and risks, which I discuss with the patient. [[A BMI under 35 is generally desirable before surgery, and patients who would like help with weight loss can start before they are seen.]]</li>
+<li>Following NICE guidance, please do not hold back a referral because of age, sex, smoking, weight or other conditions, or wait for a scoring tool. These affect the balance of benefits and risks, which I discuss with the patient. A BMI under 35 is generally desirable before surgery, and patients who would like help with weight loss can start before they are seen.</li>
 <li>Arthritis in one compartment of the knee (often medial) may be suitable for a partial knee replacement.</li>
 </ul>
 <h3>Meniscal tears</h3>
@@ -268,13 +268,13 @@ REFERRAL_PAGES = [
 <h3>Painful, stiff or unstable joint replacements</h3>
 <ul>
 <li>Wherever the original surgery was done. Please include the operation date and hospital if known.</li>
-<li><strong>Suspected infection</strong> (new pain, wound problems, fever): [[please avoid starting antibiotics before discussion, if it is safe to wait, as they can hide the diagnosis.]] Refer urgently.</li>
+<li><strong>Suspected infection</strong> (new pain, wound problems, fever): please avoid starting antibiotics before discussion, if it is safe to wait, as they can hide the diagnosis. This does not apply to a clearly superficial wound infection. Refer urgently.</li>
 </ul>
 
 <h2>Imaging that helps</h2>
 <ul>
 <li>NICE advises that osteoarthritis can be diagnosed clinically, without imaging, in people aged 45 or over with typical activity-related joint pain and no morning stiffness or stiffness lasting under 30 minutes.</li>
-<li>If you are requesting X-rays, these help most: [[<strong>hip:</strong> AP pelvis and a lateral of the affected hip; <strong>knee:</strong> standing (weight-bearing) AP and lateral, with a skyline view of the kneecap]].</li>
+<li>If you are requesting X-rays, these help most: <strong>hip:</strong> AP pelvis and a lateral of the affected hip; <strong>knee:</strong> standing (weight-bearing) AP and lateral, with a skyline view of the kneecap.</li>
 <li>An MRI is not usually needed for suspected osteoarthritis. An X-ray can usually be done at the same visit at Nuffield Health Ipswich.</li>
 </ul>
 
