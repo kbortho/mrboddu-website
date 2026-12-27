@@ -22,12 +22,13 @@ from pages_guides7 import GUIDES7
 from pages_guides8 import GUIDES8
 from pages_guides9 import GUIDES9
 from pages_guides10 import GUIDES10
-GUIDES = GUIDES + GUIDES2 + GUIDES3 + GUIDES4 + GUIDES5 + GUIDES6 + GUIDES7 + GUIDES8 + GUIDES9 + GUIDES10
+from pages_guides11 import GUIDES11, REFERRAL_PAGES
+GUIDES = GUIDES + GUIDES2 + GUIDES3 + GUIDES4 + GUIDES5 + GUIDES6 + GUIDES7 + GUIDES8 + GUIDES9 + GUIDES10 + GUIDES11
 
 OUT = os.path.join(os.path.dirname(HERE), "site")
 LASTMOD = "2026-11-09"
 HOME_LASTMOD = "2026-11-12"  # Google rating added to the homepage
-ALL = PROCEDURES + CONDITIONS + GUIDES + OTHER
+ALL = PROCEDURES + CONDITIONS + GUIDES + OTHER + REFERRAL_PAGES
 BY_SLUG = {p["slug"]: p for p in ALL}
 
 def tel(n):

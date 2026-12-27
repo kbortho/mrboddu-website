@@ -248,13 +248,20 @@ GUIDES = [
 "nav": "When is it time for a replacement?",
 "group": "guides",
 "card": "Signs it may be time to consider surgery, and why there is no need to wait for the pain to be unbearable.",
-"title": "When Is It Time for a Hip or Knee Replacement? | Mr Krishna Boddu",
-"description": "How to tell when it may be time for a hip or knee replacement: the signs, what to try first, and how the decision is made. Consultant surgeon Mr Krishna Boddu, Ipswich.",
-"h1": "When is it time for a hip or knee replacement?",
+"title": "When Is the Right Time for a Knee or Hip Replacement? Signs and When to Wait | Mr Krishna Boddu",
+"description": "When should you have a knee or hip replacement? The signs it may be the right time, what to try first, whether waiting is risky, and how the decision is made. Consultant surgeon Mr Krishna Boddu, Ipswich, Suffolk.",
+"h1": "When is the right time for a knee or hip replacement?",
 "lead": "There is no single X-ray finding or pain score that decides when you need a joint replacement. The right time is when arthritis is having a real effect on your life and other treatments are no longer enough. This page explains how to think about it.",
 "about": ("MedicalCondition", "Osteoarthritis"),
 "reviewed": (REVIEWED_GUIDES, REVIEWED_GUIDES_ISO),
 "body": """
+<h2>The short answer</h2>
+<ul>
+<li><strong>Knee:</strong> it may be the right time when knee pain limits your walking, stairs or sleep, and exercise, weight loss, painkillers and injections are no longer helping enough. See <a href="/questions-to-ask-before-a-knee-replacement/">10 questions to ask before a knee replacement</a>.</li>
+<li><strong>Hip:</strong> the same applies. Groin pain, stiffness and a limp that stop you doing what you want are the usual signs. See <a href="/signs-you-need-a-hip-replacement/">signs you may need a hip replacement</a>.</li>
+<li>You do not have to wait until the pain is unbearable, and for most people waiting a while does not make the result worse.</li>
+</ul>
+
 <h2>Signs it may be time to talk about surgery</h2>
 <ul>
 <li>Pain that limits how far you can walk, or stops you doing things you enjoy</li>

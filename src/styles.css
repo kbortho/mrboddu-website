@@ -181,6 +181,8 @@ details[open] summary { margin-bottom: .5rem; }
 @media (prefers-reduced-motion: reduce) { .card, .card:hover { transition: none; transform: none; } }
 @media print {
   .site-header { position: static; }
+  .main-nav, .mobile-nav, .site-footer, .cta-band, .consent, .crumbs, .related, .print-hide, .skip, .preview-banner { display: none !important; }
+  a { color: inherit; text-decoration: none; }
 }
 
 /* Cookie consent banner (only when the Google Ads tag is switched on) */

@@ -264,13 +264,16 @@ OTHER = [
 </ul>
 <p>To refer a patient or book an appointment, call Nuffield Health Ipswich on <a href="tel:%HOSPITAL_PHONE_TEL%">%HOSPITAL_PHONE%</a>, or book online through <a href="%BOOK_URL%">my Nuffield Health profile</a>.</p>
 
+<h2>Referral guide</h2>
+<p>My short <a href="/hip-and-knee-referral-guide/">hip and knee referral guide</a> covers when to refer, what imaging helps and red flags. You can print it or <a href="/assets/hip-and-knee-referral-guide.pdf">download it as a PDF</a>.</p>
+
 <h2>Urgent problems</h2>
 <p>Patients with a suspected infected joint replacement, a locked knee or a suspected fracture should be referred through the usual urgent routes.</p>
 
 <h2>Education evenings</h2>
 <p>I am planning education evenings on hip and knee problems for GPs and physiotherapists in Suffolk. If you would like to be invited, please ask Daniela to add you to the list.</p>
 """,
-"related": ["hip-knee-clinic", "knee-arthritis", "problem-joint-replacement", "contact"],
+"related": ["hip-and-knee-referral-guide", "hip-knee-clinic", "knee-arthritis", "problem-joint-replacement", "contact"],
 },
 {
 "slug": "contact",
