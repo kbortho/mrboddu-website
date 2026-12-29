@@ -418,7 +418,7 @@ def llms_txt():
     prices = "; ".join(f"{op} £{price}" for _, op, price in C.GUIDE_PRICES)
     return f"""# {C.NAME}, Consultant Hip and Knee Surgeon, Ipswich
 
-> Consultant orthopaedic surgeon (FRCS Tr & Orth, GMC {C.GMC}, on the GMC Specialist Register for trauma and orthopaedic surgery since 2017) specialising in hip and knee replacement, partial and robotic-assisted (Mako) knee replacement, revision hip and knee replacement, and knee arthroscopy and meniscal surgery. Private clinic at {C.HOSPITAL}, Foxhall Road, Ipswich IP4 5SW, for patients from Ipswich, Suffolk and north Essex. NHS consultant at Ipswich Hospital.
+> Consultant orthopaedic surgeon (FRCS Tr & Orth, GMC {C.GMC}, on the GMC Specialist Register for trauma and orthopaedic surgery) specialising in hip and knee replacement, partial and robotic-assisted (Mako) knee replacement, revision hip and knee replacement, and knee arthroscopy and meniscal surgery. Private clinic at {C.HOSPITAL}, Foxhall Road, Ipswich IP4 5SW, for patients from Ipswich, Suffolk and north Essex. NHS consultant at Ipswich Hospital.
 
 - Clinic: {C.CLINIC_TIMES}, at {C.HOSPITAL}
 - Secretary: {C.SECRETARY}, {C.SEC_PHONE}, {C.SEC_EMAIL}
