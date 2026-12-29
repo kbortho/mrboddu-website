@@ -4,6 +4,7 @@ BASE_URL = "https://www.mrboddu.co.uk"
 NAME = "Mr Krishna Boddu"
 POSTNOMINALS = "MBBS, MS (Orth), MRCSEd, AFRCSI, FRCS (Tr & Orth), EBOT"
 GMC = "5206961"
+GMC_URL = "https://www.gmc-uk.org/registrants/5206961"
 HOSPITAL = "Nuffield Health Ipswich Hospital"
 ADDRESS_LINES = ["Nuffield Health Ipswich Hospital", "Foxhall Road", "Ipswich", "IP4 5SW"]
 HOSPITAL_PHONE = "01473 279100"

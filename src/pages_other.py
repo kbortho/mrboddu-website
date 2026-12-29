@@ -27,7 +27,7 @@ OTHER = [
 </ul>
 
 <h2>Qualifications</h2>
-<p>MBBS, MS (Orth), MRCSEd, AFRCSI, FRCS (Tr &amp; Orth), EBOT (Fellow of the European Board of Orthopaedics and Traumatology). GMC registration number %GMC%.</p>
+<p>MBBS, MS (Orth), MRCSEd, AFRCSI, FRCS (Tr &amp; Orth), EBOT (Fellow of the European Board of Orthopaedics and Traumatology). I have been on the <a href="%GMC_URL%">GMC Specialist Register for trauma and orthopaedic surgery</a> since 2017 (GMC number %GMC%).</p>
 
 <h2>Research, artificial intelligence and teaching</h2>
 <ul>
