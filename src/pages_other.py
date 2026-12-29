@@ -339,6 +339,9 @@ OTHER = [
 <h2>Accessibility</h2>
 <p>This website aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. You should be able to zoom to 200% without losing content, navigate using a keyboard or screen reader, and read all text clearly. If you have difficulty using any part of the site, or need information in another format, please contact Daniela.</p>
 
+<h2>Company information</h2>
+<p>Mr Boddu's private practice is run by Bone and Joint Limited, a company registered in England and Wales, company number 14616067.</p>
+
 <h2>Medical information</h2>
 <p>The information on this website is general and does not replace a consultation. It is written and reviewed by Mr Krishna Boddu.</p>
 """,

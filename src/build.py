@@ -123,6 +123,7 @@ def footer():
 <div><p class="f-h">Information</p><ul>{info}</ul></div>
 </div>
 <div class="wrap f-small"><p>This website gives general information and does not replace a consultation. In an emergency call 999; for urgent medical advice call NHS 111.</p>
+<p>Mr Boddu's private practice is run by Bone and Joint Limited, a company registered in England and Wales, company number 14616067.</p>
 <p>&copy; 2026 {C.NAME} · <a href="/privacy/">Privacy, cookies and accessibility</a>{' · <a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a>' if C.GOOGLE_ADS_ID else ""}</p></div>
 </footer>"""
 
