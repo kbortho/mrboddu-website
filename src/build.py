@@ -52,7 +52,7 @@ TOKENS = {
     "NUFFIELD_PRICING": C.NUFFIELD_PRICING, "PRICES_CHECKED": C.PRICES_CHECKED,
     "GUIDE_PRICE_TABLE": guide_price_table(),
     **{f"PRICE_{k}": f"&pound;{price}" for k, _, price in C.GUIDE_PRICES},
-    "GMC": C.GMC, "HOSPITAL": C.HOSPITAL, "HOSPITAL_PHONE": C.HOSPITAL_PHONE,
+    "GMC": C.GMC, "GMC_URL": C.GMC_URL, "HOSPITAL": C.HOSPITAL, "HOSPITAL_PHONE": C.HOSPITAL_PHONE,
     "HOSPITAL_PHONE_TEL": tel(C.HOSPITAL_PHONE), "SEC_PHONE": C.SEC_PHONE,
     "SEC_PHONE_TEL": tel(C.SEC_PHONE), "SEC_EMAIL": C.SEC_EMAIL, "SECRETARY": C.SECRETARY,
     "BOOK_URL": C.BOOK_URL, "NUFFIELD_HOSPITAL": C.NUFFIELD_HOSPITAL, "MAPS": C.MAPS,
@@ -94,7 +94,7 @@ PHYSICIAN = {
     "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:30", "closes": "12:30"}],
     "knowsLanguage": ["en", "hi", "te", "ur"],
     "identifier": {"@type": "PropertyValue", "propertyID": "GMC", "value": C.GMC},
-    "sameAs": [C.DOCTIFY, C.TOPDOCTORS, C.NUFFIELD_PROFILE, C.PHIN, C.BUPA, C.NJR, C.LINKEDIN, C.RESEARCHGATE, C.ORCID, C.GOOGLE_PROFILE],
+    "sameAs": [C.DOCTIFY, C.TOPDOCTORS, C.NUFFIELD_PROFILE, C.PHIN, C.BUPA, C.NJR, C.GMC_URL, C.LINKEDIN, C.RESEARCHGATE, C.ORCID, C.GOOGLE_PROFILE],
 }
 
 NAV = [("/#treatments", "Treatments"), ("/#conditions", "Conditions"), ("/fees-insurance/", "Fees and insurance"),
@@ -418,7 +418,7 @@ def llms_txt():
     prices = "; ".join(f"{op} £{price}" for _, op, price in C.GUIDE_PRICES)
     return f"""# {C.NAME}, Consultant Hip and Knee Surgeon, Ipswich
 
-> Consultant orthopaedic surgeon (FRCS Tr & Orth, GMC {C.GMC}) specialising in hip and knee replacement, partial and robotic-assisted (Mako) knee replacement, revision hip and knee replacement, and knee arthroscopy and meniscal surgery. Private clinic at {C.HOSPITAL}, Foxhall Road, Ipswich IP4 5SW, for patients from Ipswich, Suffolk and north Essex. NHS consultant at Ipswich Hospital.
+> Consultant orthopaedic surgeon (FRCS Tr & Orth, GMC {C.GMC}, on the GMC Specialist Register for trauma and orthopaedic surgery) specialising in hip and knee replacement, partial and robotic-assisted (Mako) knee replacement, revision hip and knee replacement, and knee arthroscopy and meniscal surgery. Private clinic at {C.HOSPITAL}, Foxhall Road, Ipswich IP4 5SW, for patients from Ipswich, Suffolk and north Essex. NHS consultant at Ipswich Hospital.
 
 - Clinic: {C.CLINIC_TIMES}, at {C.HOSPITAL}
 - Secretary: {C.SECRETARY}, {C.SEC_PHONE}, {C.SEC_EMAIL}
