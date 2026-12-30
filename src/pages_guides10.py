@@ -293,6 +293,11 @@ GUIDES10 = [
 
 <h2>Am I too old?</h2>
 <p>There is no upper age limit for a hip or knee replacement. The question is whether the operation is likely to improve your life, and whether your health makes it safe enough. If you are fit enough for an anaesthetic and arthritis is limiting your life, age on its own should not stop you. See <a href="/risks-of-hip-and-knee-replacement/">risks of hip and knee replacement</a>.</p>
+
+<div class="callout">
+<p><strong>Need a hip or knee opinion?</strong></p>
+<p>I see patients with hip and knee problems at my clinic at Nuffield Health Ipswich. I see patients of all ages, and can talk through what recovery would look like for you, and the help you may need at home. You can <a href="%BOOK_URL%">book online</a> or <a href="/contact/">contact my secretary</a>.</p>
+</div>
 """,
 "sources": [LEE_20, RUSCHE_25, HUNT_HIP_13, HUNT_KNEE_14, NICE_157, NHS_HIP, NHS_KNEE],
 "related": ["hip-replacement-recovery", "knee-replacement-recovery", "help-at-home-after-hip-or-knee-replacement", "risks-of-hip-and-knee-replacement"],

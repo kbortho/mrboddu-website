@@ -124,6 +124,11 @@ GUIDES6 = [
 
 <h2>Airport scanners</h2>
 <p>Your new joint may set off the metal detector at security. You do not need a card or letter. Simply tell the security staff that you have a joint replacement.</p>
+
+<div class="callout">
+<p><strong>Need a hip or knee opinion?</strong></p>
+<p>I see patients with hip and knee problems at my clinic at Nuffield Health Ipswich. I can help you plan the timing of surgery around your work and travel. You can <a href="%BOOK_URL%">book online</a> or <a href="/contact/">contact my secretary</a>.</p>
+</div>
 """,
 "sources": [TILBURY, COOPER, NICE_89],
 "related": ["hip-replacement-recovery", "knee-replacement-recovery", "blood-clots-after-joint-replacement", "life-after-a-joint-replacement"],

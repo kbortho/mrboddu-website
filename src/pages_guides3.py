@@ -173,6 +173,11 @@ GUIDES3 = [
 <div class="callout warn">
 <p><strong>Get medical advice straight away</strong> if pain is getting worse rather than better, or comes with a red, hot or leaking wound, a fever, or pain and swelling in your calf. In an emergency, call 999.</p>
 </div>
+
+<div class="callout">
+<p><strong>Need a hip or knee opinion?</strong></p>
+<p>I see patients with hip and knee problems at my clinic at Nuffield Health Ipswich. I also see patients whose knee replacement is not settling as expected. If your operation was recent, please contact the team who did it first. You can <a href="%BOOK_URL%">book online</a> or <a href="/contact/">contact my secretary</a>.</p>
+</div>
 """,
 "sources": [NICE_157, PROSPECT_TKA, ADIE_CRYO, BESWICK, NHS_KNEE_REC],
 "related": ["knee-replacement-recovery", "swelling-after-knee-replacement", "knee-replacement-exercises", "sleeping-after-hip-or-knee-replacement"],

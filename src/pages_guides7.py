@@ -113,6 +113,11 @@ GUIDES7 = [
 
 <h2>Talking it through</h2>
 <p>At your consultation, I will look at your X-rays and explain which implants I recommend for you, and why. You are always welcome to ask about the implants and their track record.</p>
+
+<div class="callout">
+<p><strong>Need a hip or knee opinion?</strong></p>
+<p>I see patients with hip and knee problems at my clinic at Nuffield Health Ipswich. I can talk you through which implant I would recommend for you, and why. You can <a href="%BOOK_URL%">book online</a> or <a href="/contact/">contact my secretary</a>.</p>
+</div>
 """,
 "sources": [NJR_23, NJR_22, BODDU_HIP23, AOANJRR_26H, MORLOCK_24, DESTEIGER_18, HOWARD_17, OWEN_14, NICE_157B],
 "related": ["hip-replacement", "how-long-do-hip-and-knee-replacements-last", "anterior-or-posterior-approach-hip-replacement", "robotic-hip-and-knee-replacement"],
@@ -225,6 +230,11 @@ GUIDES7 = [
 <li>If you are paying for yourself, Nuffield Health Ipswich will give you a fixed-price package for each operation. See <a href="/private-hip-and-knee-replacement-cost/">the cost of a private hip or knee replacement</a>.</li>
 </ul>
 <p>If both of your knees need replacing, see <a href="/both-knees-replaced-at-the-same-time/">having both knees replaced</a>.</p>
+
+<div class="callout">
+<p><strong>Need a hip or knee opinion?</strong></p>
+<p>I see patients with hip and knee problems at my clinic at Nuffield Health Ipswich. If both hips are troubling you, I can assess both and talk through whether one at a time or both together is right for you. You can <a href="%BOOK_URL%">book online</a> or <a href="/contact/">contact my secretary</a>.</p>
+</div>
 """,
 "sources": [PARTRIDGE_20, RAMEZANI_22, NICE_157B],
 "related": ["hip-replacement", "hip-replacement-recovery", "both-knees-replaced-at-the-same-time", "when-to-have-a-hip-or-knee-replacement"],
