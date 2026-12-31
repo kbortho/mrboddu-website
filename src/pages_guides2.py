@@ -185,6 +185,14 @@ GUIDES2 = [
 <h2>How often can I have one?</h2>
 <p>Injections are usually spaced at least 3 months apart, and most people have no more than a few in a year. If injections stop helping, or are needed more and more often, it is worth talking about other options, including surgery.</p>
 
+<h2>Steroid injection or knee replacement?</h2>
+<p>A steroid (cortisone) injection and a knee replacement do different jobs.</p>
+<ul>
+<li><strong>A steroid injection</strong> can ease pain for a few weeks to a few months, but it does not change the arthritis.</li>
+<li><strong>A knee replacement</strong> replaces the worn surfaces and gives lasting relief for most people, but it is a major operation, with a recovery of several months.</li>
+</ul>
+<p>An injection can be a reasonable choice when pain flares, to help you exercise, or while you decide about surgery. If injections help less each time, or pain stops you doing the things that matter to you, it is worth talking about a <a href="/knee-replacement/">knee replacement</a>. The same applies to the hip.</p>
+
 <h2>Injections and joint replacement surgery</h2>
 <p>If you are planning a joint replacement, it is usually best to avoid a steroid injection into that joint in the 3 months before surgery, because it may increase the risk of infection.</p>
 

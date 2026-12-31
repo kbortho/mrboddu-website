@@ -76,6 +76,19 @@ GUIDES = [
 <li>The knee keeps improving for up to a year. Kneeling will not damage your new knee, but many people find it uncomfortable at first.</li>
 </ul>
 
+<h2>Walking after a knee replacement: timeline</h2>
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">When</th><th scope="col">Walking</th></tr></thead>
+<tbody>
+<tr><th scope="row">Day of surgery or next morning</th><td>Up and walking with a frame or crutches, with the physiotherapists.</td></tr>
+<tr><th scope="row">Weeks 1 to 2</th><td>Short walks around the house with crutches, a little further each day.</td></tr>
+<tr><th scope="row">Weeks 2 to 6</th><td>Walking further and more confidently. Many people move from crutches to one stick.</td></tr>
+<tr><th scope="row">Weeks 6 to 12</th><td>Many people walk without crutches or sticks.</td></tr>
+<tr><th scope="row">3 months onwards</th><td>Longer walks are usually comfortable, and walking keeps improving for up to a year.</td></tr>
+</tbody>
+</table></div>
+<p>Everyone is different, and your physiotherapist will guide you.</p>
+
 <h2>Tips for a good recovery</h2>
 <ul>
 <li><strong>Exercises:</strong> little and often is better than a long session once a day. See the <a href="/knee-replacement-exercises/">knee exercises, with diagrams</a>.</li>
@@ -350,8 +363,8 @@ GUIDES = [
 <h3>Nuffield Health's price promise</h3>
 <p>Nuffield Health says that its prices are all-inclusive, with no hidden costs, that it will equal any comparable price, and that there are no time limits on your aftercare.</p>
 
-<h3>Spreading the cost</h3>
-<p>If you are paying for yourself, Nuffield Health offers a 0% personal medical loan over 10, 12 or 24 months, so that you can spread the cost of your treatment.</p>
+<h3>Finance and payment plans</h3>
+<p>If you are paying for yourself, Nuffield Health offers interest-free finance: a 0% personal medical loan over 10, 12 or 24 months, so that you can spread the cost of your treatment in monthly payments.</p>
 
 <p>These terms are set by Nuffield Health, not by me, and can change. <strong>Please confirm the current terms with Nuffield Health Ipswich</strong> on <a href="tel:+441473279179">01473 279179</a>, or see <a href="https://www.nuffieldhealth.com/hospitals/ipswich/treatments/partial-knee-replacement#price">Nuffield Health Ipswich's price page</a>.</p>
 

@@ -60,9 +60,9 @@ OTHER = [
 "nav": "Hip and knee clinic",
 "group": "practice",
 "card": "Assessment, scans and a clear plan, with or without surgery.",
-"title": "Hip and Knee Pain Clinic in Ipswich | Mr Krishna Boddu",
-"description": "Private hip and knee clinic at Nuffield Health Ipswich Hospital: assessment, X-rays and scans, and a clear treatment plan with consultant surgeon Mr Krishna Boddu.",
-"h1": "Hip and knee clinic",
+"title": "Orthopaedic Hip and Knee Clinic in Ipswich | Mr Krishna Boddu",
+"description": "Private orthopaedic hip and knee clinic at Nuffield Health Ipswich Hospital: assessment, X-rays and scans, and a clear treatment plan with consultant surgeon Mr Krishna Boddu.",
+"h1": "Orthopaedic hip and knee clinic",
 "lead": "My clinic at Nuffield Health Ipswich Hospital is for adults with hip or knee pain, stiffness, swelling or injury, and for anyone with a problem with an existing hip or knee replacement.",
 "about": ("MedicalClinic", "Hip and knee clinic"),
 "body": """
@@ -100,7 +100,7 @@ OTHER = [
 },
 {
 "slug": "fees-insurance",
-"lastmod": "2026-11-14",
+"lastmod": "2026-12-31",
 "nav": "Fees and insurance",
 "group": "practice",
 "title": "Fees and Insurance | Mr Krishna Boddu, Ipswich",
@@ -121,10 +121,11 @@ OTHER = [
 </table>
 <p>Daniela handles my billing and can answer any questions about fees.</p>
 
-<h2>Insurance</h2>
+<h2>Using Bupa or other health insurance</h2>
 <p>I am recognised by:</p>
 <ul class="insurers">%INSURER_LIST%</ul>
 <p>I am a <strong>Bupa fee-assured</strong> consultant, so Bupa members pay no shortfall on my fees for eligible treatment (your policy excess may still apply). If your insurer is not listed, please ask Daniela.</p>
+<p>Your insurer decides what your policy covers. Many policies cover a hip or knee replacement, but some limit outpatient consultations or scans, or have an excess, so please check with your insurer before your first appointment.</p>
 <ol>
 <li>Check that your policy covers outpatient consultations and the treatment you may need.</li>
 <li>Ask your GP for a referral letter if your insurer needs one.</li>
