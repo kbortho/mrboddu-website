@@ -1,6 +1,9 @@
 # Common questions for the main procedure pages. Shown on the page and as FAQPage schema.
 # Facts must match practice-facts and the page itself (stays, survival figures, revision venue).
 
+SOON = ("How soon can I be seen and have surgery?",
+        "New private consultations at Nuffield Health Ipswich are usually available within 1 to 2 weeks. If you decide to go ahead, once your pre-operative checks are done, surgery can usually be booked within 4 to 6 weeks, on a date that suits you. Daniela can give you the current waits.")
+
 COST = ("How much does it cost privately?",
         'If you are insured, your policy usually covers the consultation, tests and surgery: please check with your insurer and get a pre-authorisation number. If you are paying for yourself, a new consultation with me is £200, and Nuffield Health Ipswich will give you a fixed-price package for the operation once we have agreed your treatment. See <a href="/private-hip-and-knee-replacement-cost/">what a private hip or knee replacement costs</a>.')
 
@@ -12,6 +15,7 @@ FAQS = {
    'Most people drive again after about 6 weeks and are back to most everyday activities within 3 months. Full recovery can take up to 12 months. See <a href="/hip-replacement-recovery/">recovery after a hip replacement</a>.'),
   ("How long does a hip replacement last?",
    'For the implants I use, National Joint Registry figures show that 96 in 100 last more than 20 years with an uncemented cup and a cemented stem (a hybrid hip), and 96 in 100 last more than 15 years when fully uncemented. See <a href="/how-long-do-hip-and-knee-replacements-last/">how long replacements last</a>.'),
+  SOON,
   COST,
   ("Do I need a robotic hip replacement?",
    'Usually not. I am trained in Mako robotic-assisted surgery, but recent trials and registry studies have not shown better results for routine use. It may help in some complex cases. See <a href="/robotic-hip-and-knee-replacement/">robotic-assisted surgery</a>.'),
@@ -25,6 +29,7 @@ FAQS = {
    'For the implants I use, National Joint Registry figures show that 96 in 100 last more than 20 years. See <a href="/how-long-do-hip-and-knee-replacements-last/">how long replacements last</a>.'),
   ("Could I have a partial knee replacement instead?",
    'Possibly, if arthritis affects only one part of your knee and the ligaments are healthy. I will check this with X-rays at your consultation. See <a href="/partial-vs-total-knee-replacement/">partial or total knee replacement</a>.'),
+  SOON,
   COST,
 ],
 "partial-knee-replacement": [
@@ -36,6 +41,7 @@ FAQS = {
    "For the partial knees I use, National Joint Registry figures show that 91 in 100 last more than 15 years, compared with 96 in 100 lasting more than 20 years for the total knee replacements I use."),
   ("Am I suitable for a partial knee replacement?",
    'It suits people whose arthritis is in one part of the knee, with healthy ligaments. I will check this with X-rays at your consultation. See <a href="/partial-vs-total-knee-replacement/">partial or total knee replacement</a>.'),
+  SOON,
   COST,
 ],
 "revision-hip-replacement": [
