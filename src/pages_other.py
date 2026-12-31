@@ -60,9 +60,9 @@ OTHER = [
 "nav": "Hip and knee clinic",
 "group": "practice",
 "card": "Assessment, scans and a clear plan, with or without surgery.",
-"title": "Hip and Knee Pain Clinic in Ipswich | Mr Krishna Boddu",
-"description": "Private hip and knee clinic at Nuffield Health Ipswich Hospital: assessment, X-rays and scans, and a clear treatment plan with consultant surgeon Mr Krishna Boddu.",
-"h1": "Hip and knee clinic",
+"title": "Orthopaedic Hip and Knee Clinic in Ipswich | Mr Krishna Boddu",
+"description": "Private orthopaedic hip and knee clinic at Nuffield Health Ipswich Hospital: assessment, X-rays and scans, and a clear treatment plan with consultant surgeon Mr Krishna Boddu.",
+"h1": "Orthopaedic hip and knee clinic",
 "lead": "My clinic at Nuffield Health Ipswich Hospital is for adults with hip or knee pain, stiffness, swelling or injury, and for anyone with a problem with an existing hip or knee replacement.",
 "about": ("MedicalClinic", "Hip and knee clinic"),
 "body": """
@@ -94,13 +94,16 @@ OTHER = [
 
 <h2>Clinic times</h2>
 <p>My clinic at %HOSPITAL% runs on %CLINIC_TIMES%. Daniela will offer you the next available appointment.</p>
+
+<h2>How soon can I be seen?</h2>
+<p>New private consultations at Nuffield Health Ipswich are usually available within 1 to 2 weeks. If you decide to go ahead, once your pre-operative checks are done, surgery can usually be booked within 4 to 6 weeks, on a date that suits you. Daniela can give you the current waits.</p>
 """,
 "sources": ['<a href="https://www.nice.org.uk/guidance/ng226">NICE guideline NG226: Osteoarthritis in over 16s: diagnosis and management (2022)</a>'],
 "related": ["fees-insurance", "contact", "second-opinion", "your-operation"],
 },
 {
 "slug": "fees-insurance",
-"lastmod": "2026-11-14",
+"lastmod": "2026-12-31",
 "nav": "Fees and insurance",
 "group": "practice",
 "title": "Fees and Insurance | Mr Krishna Boddu, Ipswich",
@@ -121,10 +124,11 @@ OTHER = [
 </table>
 <p>Daniela handles my billing and can answer any questions about fees.</p>
 
-<h2>Insurance</h2>
+<h2>Using Bupa or other health insurance</h2>
 <p>I am recognised by:</p>
 <ul class="insurers">%INSURER_LIST%</ul>
 <p>I am a <strong>Bupa fee-assured</strong> consultant, so Bupa members pay no shortfall on my fees for eligible treatment (your policy excess may still apply). If your insurer is not listed, please ask Daniela.</p>
+<p>Your insurer decides what your policy covers. Many policies cover a hip or knee replacement, but some limit outpatient consultations or scans, or have an excess, so please check with your insurer before your first appointment.</p>
 <ol>
 <li>Check that your policy covers outpatient consultations and the treatment you may need.</li>
 <li>Ask your GP for a referral letter if your insurer needs one.</li>
@@ -303,6 +307,9 @@ OTHER = [
 <figure class="wide"><img src="/assets/nuffield-ipswich-800.jpg" srcset="/assets/nuffield-ipswich-800.jpg 800w, /assets/nuffield-ipswich-1360.jpg 1360w" sizes="(max-width: 820px) 100vw, 760px" width="800" height="398" alt="Nuffield Health Ipswich Hospital entrance on Foxhall Road" loading="lazy"></figure>
 <p><strong>Clinic:</strong> %CLINIC_TIMES%</p>
 <p>%ADDRESS_HTML%<br>Nuffield Health Ipswich bookings: <a href="tel:%HOSPITAL_PHONE_TEL%">%HOSPITAL_PHONE%</a><br><a href="%GOOGLE_PROFILE%">Get directions on Google Maps</a></p>
+
+<h2>How soon can I be seen?</h2>
+<p>New private consultations at Nuffield Health Ipswich are usually available within 1 to 2 weeks. If you decide to go ahead, once your pre-operative checks are done, surgery can usually be booked within 4 to 6 weeks, on a date that suits you. Daniela can give you the current waits.</p>
 
 <h2>Before you book</h2>
 <ul>

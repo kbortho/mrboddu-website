@@ -63,6 +63,9 @@ CONDITIONS = [
 <h2>Diagnosis</h2>
 <p>Knee arthritis is usually diagnosed from your symptoms and an examination, with standing X-rays to show which parts of the knee are worn. This matters, because arthritis limited to one part of the knee may be suitable for a <a href="/partial-knee-replacement/">partial knee replacement</a>.</p>
 
+<h2>What does &ldquo;bone on bone&rdquo; mean?</h2>
+<p>&ldquo;Bone on bone&rdquo; describes how an X-ray looks when the cartilage has worn away and the gap between the bones has gone. It shows that the arthritis is advanced. It does not, on its own, mean that you need surgery: the decision depends on how much the knee affects your life and how well other treatments help. When pain stays bad despite those treatments, a knee replacement usually works well for bone-on-bone arthritis.</p>
+
 <h2>Treatment without surgery</h2>
 <ul>
 <li><strong>Exercise and physiotherapy</strong> to strengthen the thigh muscles</li>
