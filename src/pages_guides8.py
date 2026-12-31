@@ -61,7 +61,7 @@ GUIDES8 = [
 <thead><tr><th scope="col">Risk</th><th scope="col">How common</th></tr></thead>
 <tbody>
 <tr><td>Infection in the new joint</td><td>About 1 in 100</td></tr>
-<tr><td>Blood clot in the leg or lung that causes symptoms</td><td>About 2 in 100, with blood-thinning injections</td></tr>
+<tr><td>Blood clot in the leg or lung (DVT or PE) that causes symptoms</td><td>About 2 in 100, with blood-thinning injections</td></tr>
 <tr><td>Dislocation (hip replacement)</td><td>About 1 in 100 or fewer in large studies</td></tr>
 <tr><td>Troublesome long-term pain</td><td>About 1 in 10 after a hip replacement, and up to 2 in 10 after a knee replacement</td></tr>
 <tr><td>Nerve injury causing weakness</td><td>Less than 1 in 100</td></tr>
@@ -225,7 +225,7 @@ GUIDES8 = [
 <li><strong>Insulin:</strong> the dose is usually adjusted, not stopped. You will be given a plan.</li>
 </ul>
 
-<h2>Weight-loss injections (Wegovy, Mounjaro, Ozempic)</h2>
+<h2>Weight-loss injections (Ozempic, Wegovy and Mounjaro)</h2>
 <p>Semaglutide (Wegovy, Ozempic) and tirzepatide (Mounjaro) are GLP-1 medicines. They slow down how quickly your stomach empties, so food can stay in your stomach for longer than usual, even after normal fasting. During an anaesthetic, this can increase the risk of stomach contents getting into the lungs.</p>
 <ul>
 <li><strong>Always tell us you take one</strong>, even if you buy it privately or online. The UK medicines regulator (MHRA) asks every patient to tell their healthcare team and anaesthetist.</li>
