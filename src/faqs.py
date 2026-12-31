@@ -89,6 +89,8 @@ FAQS = {
    "At Nuffield Health Ipswich, the all-inclusive guide prices are %PRICE_KNEE% for a knee replacement and %PRICE_PKR% for a partial knee replacement. Prices can change, so please check the current price with the hospital."),
   ("Does a ceramic hip replacement cost more?",
    'No. The hip I usually use, a ceramic ball on a highly cross-linked polyethylene (plastic) liner, is included in the Nuffield Health Ipswich guide price. See <a href="/which-hip-replacement-implant/">which hip replacement implant is best?</a>'),
+  ("How long is the wait for private surgery?",
+   SOON[1]),
   ("Is the consultation included in the price?",
    "Usually not. A new consultation with me costs &pound;200, and X-rays or scans are charged separately by the hospital. The surgery price covers your pre-assessment, operation, hospital stay and care after you go home."),
   ("Will my health insurance pay for a hip or knee replacement?",
