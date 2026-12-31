@@ -41,7 +41,7 @@ FAQS = {
 ],
 "partial-knee-replacement": [
   ("How long will I be in hospital after a partial knee replacement?",
-   "Usually 0 to 1 nights. Some people go home on the day of surgery."),
+   "Usually 0 to 1 nights. Some people have it as a day-case (same-day discharge) and go home on the day of surgery."),
   ("How long does recovery take?",
    "Recovery is usually quicker than after a total knee replacement. Many people drive again after 4 to 6 weeks."),
   ("How long does a partial knee replacement last?",
