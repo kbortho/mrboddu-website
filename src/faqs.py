@@ -4,6 +4,13 @@
 SOON = ("How soon can I be seen and have surgery?",
         "New private consultations at Nuffield Health Ipswich are usually available within 1 to 2 weeks. If you decide to go ahead, once your pre-operative checks are done, surgery can usually be booked within 4 to 6 weeks, on a date that suits you. Daniela can give you the current waits.")
 
+BOOKING = [
+  ("Can I book without a GP referral?",
+   "Yes, if you are paying for yourself. A GP letter is helpful but not essential. If you are using health insurance, most insurers need a GP or other referral and a pre-authorisation number before your appointment, so please check with your insurer first."),
+  ("How long is the wait for private surgery?",
+   SOON[1]),
+]
+
 COST = ("How much does it cost privately?",
         'If you are insured, your policy usually covers the consultation, tests and surgery: please check with your insurer and get a pre-authorisation number. If you are paying for yourself, a new consultation with me is £200, and Nuffield Health Ipswich will give you a fixed-price package for the operation once we have agreed your treatment. See <a href="/private-hip-and-knee-replacement-cost/">what a private hip or knee replacement costs</a>.')
 
@@ -34,7 +41,7 @@ FAQS = {
 ],
 "partial-knee-replacement": [
   ("How long will I be in hospital after a partial knee replacement?",
-   "Usually 0 to 1 nights. Some people go home on the day of surgery."),
+   "Usually 0 to 1 nights. Some people have it as a day-case (same-day discharge) and go home on the day of surgery."),
   ("How long does recovery take?",
    "Recovery is usually quicker than after a total knee replacement. Many people drive again after 4 to 6 weeks."),
   ("How long does a partial knee replacement last?",
@@ -89,4 +96,6 @@ FAQS = {
   ("Can I spread the cost?",
    "Nuffield Health offers a 0% personal medical loan over 10, 12 or 24 months for self-paying patients. Please check the current terms with the hospital."),
 ],
+"contact": BOOKING,
+"hip-knee-clinic": BOOKING,
 }

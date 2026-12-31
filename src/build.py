@@ -236,7 +236,7 @@ def render_page(p):
     faq = FAQS.get(p["slug"])
     if faq:
         qa = "".join(f'<h3>{q}</h3><p>{fill(a)}</p>' for q, a in faq)
-        parts.append(f'<section class="faq" id="questions"><h2>Common questions</h2>{qa}</section>')
+        parts.append(f'<section class="faq" id="questions"><h2>{p.get("faq_title", "Common questions")}</h2>{qa}</section>')
     if p.get("sources"):
         items = "".join(f"<li>{s}</li>" for s in p["sources"])
         parts.append(fill(f'<section class="sources"><h2>Sources</h2><ul>{items}</ul></section>'))

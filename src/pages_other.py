@@ -57,6 +57,7 @@ OTHER = [
 },
 {
 "slug": "hip-knee-clinic",
+"faq_title": "Booking and how soon you can be seen",
 "nav": "Hip and knee clinic",
 "group": "practice",
 "card": "Assessment, scans and a clear plan, with or without surgery.",
@@ -94,9 +95,6 @@ OTHER = [
 
 <h2>Clinic times</h2>
 <p>My clinic at %HOSPITAL% runs on %CLINIC_TIMES%. Daniela will offer you the next available appointment.</p>
-
-<h2>How soon can I be seen?</h2>
-<p>New private consultations at Nuffield Health Ipswich are usually available within 1 to 2 weeks. If you decide to go ahead, once your pre-operative checks are done, surgery can usually be booked within 4 to 6 weeks, on a date that suits you. Daniela can give you the current waits.</p>
 """,
 "sources": ['<a href="https://www.nice.org.uk/guidance/ng226">NICE guideline NG226: Osteoarthritis in over 16s: diagnosis and management (2022)</a>'],
 "related": ["fees-insurance", "contact", "second-opinion", "your-operation"],
@@ -281,6 +279,7 @@ OTHER = [
 },
 {
 "slug": "contact",
+"faq_title": "Booking and how soon you can be seen",
 "lastmod": "2026-11-12",
 "nav": "Contact",
 "group": "practice",
@@ -307,9 +306,6 @@ OTHER = [
 <figure class="wide"><img src="/assets/nuffield-ipswich-800.jpg" srcset="/assets/nuffield-ipswich-800.jpg 800w, /assets/nuffield-ipswich-1360.jpg 1360w" sizes="(max-width: 820px) 100vw, 760px" width="800" height="398" alt="Nuffield Health Ipswich Hospital entrance on Foxhall Road" loading="lazy"></figure>
 <p><strong>Clinic:</strong> %CLINIC_TIMES%</p>
 <p>%ADDRESS_HTML%<br>Nuffield Health Ipswich bookings: <a href="tel:%HOSPITAL_PHONE_TEL%">%HOSPITAL_PHONE%</a><br><a href="%GOOGLE_PROFILE%">Get directions on Google Maps</a></p>
-
-<h2>How soon can I be seen?</h2>
-<p>New private consultations at Nuffield Health Ipswich are usually available within 1 to 2 weeks. If you decide to go ahead, once your pre-operative checks are done, surgery can usually be booked within 4 to 6 weeks, on a date that suits you. Daniela can give you the current waits.</p>
 
 <h2>Before you book</h2>
 <ul>

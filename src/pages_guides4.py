@@ -20,7 +20,7 @@ GUIDES4 = [
 "title": "Both Knees Replaced at the Same Time? | Mr Krishna Boddu, Ipswich",
 "description": "Should both knees be replaced at once? Why I usually advise one knee at a time, the extra risks and harder recovery, and the rare exceptions. Mr Krishna Boddu, Ipswich.",
 "h1": "Having both knees replaced at the same time",
-"lead": "If arthritis is bad in both knees, it is natural to want both done in one go. I do not usually recommend this. For most people, replacing one knee and then the other a few months later is safer and makes recovery easier. This page explains why.",
+"lead": "If arthritis is bad in both knees, it is natural to want both done in one go (a bilateral knee replacement). I do not usually recommend this. For most people, replacing one knee and then the other a few months later is safer and makes recovery easier. This page explains why.",
 "about": ("MedicalProcedure", "Bilateral knee replacement"),
 "reviewed": REVIEWED4,
 "body": """
